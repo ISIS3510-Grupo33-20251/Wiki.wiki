@@ -7,8 +7,6 @@ The **Micro Sprint 2 (MS2)** focuses on practicing the design thinking process. 
 **Deliverable:** The URL of this wiki page in BN.  
 **Total Points:** 10 points  
 
-*Note: The last edit timestamp will be verified on GitHub (GMT-0), while the deadline is in GMT-5.*
-
 ## Deliverable Breakdown
 ### 1. Selected Problems (Mandatory, 0 Points)
 List the four problems identified in O1:
