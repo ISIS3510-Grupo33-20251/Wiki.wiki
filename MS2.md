@@ -20,13 +20,13 @@ List the four problems identified in O1:
 ## Interviews
 Each team member conducted at least one interview using techniques from class and C1. The team consists of **5 members**, so a total of **5 interviews** are required.
 
-| Team Member  | Interview Link |
-|-------------|----------------|
-| [Integrante 1](./Integrante1) | Interview 1 |
-| [Integrante 2](./Integrante2) | Interview 2 |
-| [Integrante 3](./Integrante3) | Interview 3 |
-| [Integrante 4](./Integrante4) | Interview 4 |
-| [Integrante 5](./Integrante5) | Interview 5 |
+| Team Member  | Interview Link | Problem # |
+|-------------|----------------|----------------|
+| [Integrante 1](./Integrante1) | Interview 1 | |
+| [Integrante 2](./Integrante2) | Interview 2 | |
+| [Integrante 3](./Integrante3) | Interview 3 | |
+| [Integrante 4](./Integrante4) | Interview 4 | |
+| [Integrante 5](./Integrante5) | Interview 5 | |
 
 ## Interview Summary (2 Points)
 A single audio summary file (maximum **5 minutes**) containing the most relevant segments from each interview.
