@@ -22,11 +22,11 @@ Each team member conducted at least one interview using techniques from class an
 
 | Team Member  | Interview Link | Problem # |
 |-------------|----------------|----------------|
-| [Integrante 1](./Integrante1) | Interview 1 | |
-| [Integrante 2](./Integrante2) | Interview 2 | |
-| [Integrante 3](./Integrante3) | Interview 3 | |
-| [Integrante 4](./Integrante4) | Interview 4 | |
-| [Integrante 5](./Integrante5) | Interview 5 | |
+| Integrante 1 | [Interview 1](./Interview1) | |
+| Integrante 2 | [Interview 2](./Interview2) | |
+| Integrante 3 | [Interview 3](./Interview3) | |
+| Integrante 4 | [Interview 4](./Interview4) | |
+| Integrante 5 | [Interview 5](./Interview5) | |
 
 ## Interview Summary (2 Points)
 A single audio summary file (maximum **5 minutes**) containing the most relevant segments from each interview.
