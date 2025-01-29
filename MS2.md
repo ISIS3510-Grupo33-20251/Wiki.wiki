@@ -10,7 +10,7 @@ The **Micro Sprint 2 (MS2)** focuses on practicing the design thinking process. 
 ## Deliverable Breakdown
 ### 1. Selected Problems (Mandatory, 0 Points)
 List the four problems identified in O1:
-- Problem 1: University gatronomic offer
+- Problem 1: Academic Organization
 - Problem 2: Clothes in Bogotá (reuse)
 - Problem 3: Campus Interactive Map Application
 - Problem 4: Los Andes Parking App
