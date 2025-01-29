@@ -26,7 +26,7 @@ Each team member conducted at least one interview using techniques from class an
 | Maria Alejandra Lizarazo | [Interview 2](./Interview2) | |
 | Juana Mejia | [Interview 3](./Interview3) | |
 | Alejandro Gonzalez | [Interview 4](./Interview4) | |
-| Nicolas Ruiz | [Interview 5](./Interview5) | |
+| Nicolas Ruiz | [Interview 5](./Interview5) | 1 |
 
 ## Interview Summary (2 Points)
 A single audio summary file (maximum **5 minutes**) containing the most relevant segments from each interview.
