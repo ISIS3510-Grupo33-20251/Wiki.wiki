@@ -1,7 +1,7 @@
 # Interview [X]
 
 ## Interview Details
-- **Interviewer:** [Integrante X]
+- **Interviewer:** Nicolás Ruiz
 - **Interviewee:** [Name]
 - **Date:** [YYYY-MM-DD]
 - **Duration:** [XX minutes]
