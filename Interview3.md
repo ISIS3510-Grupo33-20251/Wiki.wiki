@@ -1,10 +1,10 @@
-# Interview [X]
+# Interview 3
 
 ## Interview Details
-- **Interviewer:** [Integrante X]
-- **Interviewee:** [Name]
-- **Date:** [YYYY-MM-DD]
-- **Duration:** [XX minutes]
+- **Interviewer:** Juana Mejia
+- **Interviewee:** Manuel Mejia
+- **Date:** [2025-01-28]
+- **Duration:** [9 minutes]
 - **Topic:** [Brief description of the interview topic]
 
 ## Interview Structure
@@ -13,10 +13,10 @@ Below is the structure of the interview, including the questions asked and their
 ### Questions & Purpose
 | Question | Purpose |
 |----------|---------|
-| Q1: [Insert question] | [Purpose of the question] |
-| Q2: [Insert question] | [Purpose of the question] |
-| Q3: [Insert question] | [Purpose of the question] |
-| Q4: [Insert question] | [Purpose of the question] |
+| Q1:  Have you ever faced difficulties navigating the campus?  | Understand the pain points that students face when they have to navigate the campus and find a new place.|
+| Q2: What are the most challenging places to find on campus? (study spots, cafeterias, coffee places, classrooms) | Identify the main areas where students need the most assistance.  |
+| Q3: Would an interactive campus map with real-time navigation be useful for you? Why or why not?| Find out how useful and interesting an interactive map may be  |
+| Q4: What features would you like to see in a campus map app? (crowd indicators, event locations, building locations, places to study) | Find the preferences of which features might be the most useful |
 
 ## Key Insights & Summary
 Summarize the key takeaways from the interview. Highlight any notable responses, trends, or observations.
