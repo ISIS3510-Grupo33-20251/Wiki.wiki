@@ -1,11 +1,11 @@
 # Interview [X]
 
 ## Interview Details
-- **Interviewer:** [Integrante X]
-- **Interviewee:** [Name]
-- **Date:** [YYYY-MM-DD]
+- **Interviewer:** Pablo Pedreros
+- **Interviewee:** Valeria Tolosa
+- **Date:** [2025-01-29]
 - **Duration:** [XX minutes]
-- **Topic:** [Brief description of the interview topic]
+- **Topic:** Short interview on the interviewee thoughts on fashion reuse systems, weather or not they use them and what stops them or what would encourage them to start using them.
 
 ## Interview Structure
 Below is the structure of the interview, including the questions asked and their purpose.
