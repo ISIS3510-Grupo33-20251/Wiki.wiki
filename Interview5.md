@@ -2,8 +2,8 @@
 
 ## Interview Details
 - **Interviewer:** Nicolás Ruiz
-- **Interviewee:** [Name]
-- **Date:** [YYYY-MM-DD]
+- **Interviewee:** Samuel Goncalves
+- **Date:** 2025-01-29
 - **Duration:** [XX minutes]
 - **Topic:** [Brief description of the interview topic]
 
