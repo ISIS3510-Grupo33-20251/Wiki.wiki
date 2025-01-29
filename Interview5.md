@@ -13,10 +13,18 @@ Below is the structure of the interview, including the questions asked and their
 ### Questions & Purpose
 | Question | Purpose |
 |----------|---------|
-| Q1: [Insert question] | [Purpose of the question] |
-| Q2: [Insert question] | [Purpose of the question] |
-| Q3: [Insert question] | [Purpose of the question] |
-| Q4: [Insert question] | [Purpose of the question] |
+Can you describe how you currently manage your academic tasks and schedules? | Get to know the interviewee. |
+Q1. What challenges do you face when managing your academic responsibilities? | Get more details of the problem that the person is facing.|
+Q2. What tools or methods do you use to stay organized? | Understand the interviewee’s current practices.|
+Q3. How do you keep track of deadlines for assignments and exams? | Understand how the interviewee manages deadlines.|
+Q4. How do you decide which apps or tools to use for academic organization? | Gather insights into decision-making processes.|
+Q5. How do you store and access your academic notes and materials?" | Learn about the interviewee’s resource management.|
+Q6. How do you coordinate free periods or study sessions with friends? | Understand social aspects of academic organization.|
+Q7. What do you think is missing from your current academic organization system? | Identify gaps or inefficiencies in existing solutions.|
+Q8. How do you feel about having a single platform to manage all your academic needs?" | Assess openness to a new solution.|
+Q9. What features would you find most useful in an academic organization app? | Identify key functionalities that the interviewee values.|
+Q10. How would you like an academic organization app to look and function? | Gather insights into user preferences.|
+Q11. Is there anything else you would like to share about your academic organization habits? | Ensure all relevant insights are captured.|
 
 ## Key Insights & Summary
 Summarize the key takeaways from the interview. Highlight any notable responses, trends, or observations.
