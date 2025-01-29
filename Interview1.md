@@ -11,18 +11,18 @@
 Below is the structure of the interview, including the questions asked and their purpose.
 
 ### Questions & Purpose
-| Question | Purpose |
-|----------|---------|
-| Q1: What's your relationship with fashion and shopping? | Get context of the kind of consumer they are. |
-| Q2: How often do you buy new clothes, and what influences your purchases? | Identify the frequency of consumption and what drives it (trends, sales, social media, etc.). |
-| Q3: Where do you usually shop for clothes, and why? | Determine preferred shopping channels (online/offline), and convenience factors. |
-| Q4: What do you do to your clothes when you no longer plan to use them? | Identify whether they donate, throw away, resell, or store clothes. |
-| Q5: Have you ever considered reusing, donating, or swapping clothes? if not, what stops you? | Understand their thoughts on clothing reuse and personal barriers that prevent them from reusing. |
-| Q6: Do you think it’s difficult to find ways to swap or donate clothes in Bogotá? | Identify any external barrier that could be preventing them to reuse. |
-| Q7: What would make you more likely to participate in a clothing reuse system (e.g., swapping, donating, selling)? | Identify what kind of incentives would encourage them to be part of sustainable systems. |
-| Q8: Would you prefer a digital or in-person way to donate, swap or sell your clothes? Why? | Determine preferences for how they would like the reuse system to be. |
-| Q9: Do you think people around you would be open to wearing second-hand clothes? | Identify social perceptions about second-hand clothing. |
-| Q10: If you knew a more sustainable option existed, would you still buy fast fashion? What would make you switch? | Understand what could drive behavioral change. |
+| Question | Purpose | Type of Question | Format |
+|----------|---------|------------------|--------|
+| Q1: What's your relationship with fashion and shopping? | Get context of the kind of consumer they are. | Introduction | Open-ended |
+| Q2: How often do you buy new clothes, and what influences your purchases? | Identify the frequency of consumption and what drives it (trends, sales, social media, etc.). | General curiosity | Open-ended |
+| Q3: Where do you usually shop for clothes, and why? | Determine preferred shopping channels (online/offline), and convenience factors. | General curiosity | Open-ended |
+| Q4: What do you do to your clothes when you no longer plan to use them? | Identify whether they donate, throw away, resell, or store clothes. | General curiosity | Open-ended |
+| Q5: Have you ever considered reusing, donating, or swapping clothes? If not, what stops you? | Understand their thoughts on clothing reuse and personal barriers that prevent them from reusing. | Focused curiosity | Open-ended |
+| Q6: Do you think it’s difficult to find ways to swap or donate clothes in Bogotá? | Identify any external barrier that could be preventing them from reusing. | Focused curiosity | Open-ended |
+| Q7: What would make you more likely to participate in a clothing reuse system (e.g., swapping, donating, selling)? | Identify what kind of incentives would encourage them to be part of sustainable systems. | Focused curiosity | Open-ended |
+| Q8: Would you prefer a digital or in-person way to donate, swap, or sell your clothes? Why? | Determine preferences for how they would like the reuse system to be. | Focused curiosity | Open-ended |
+| Q9: Do you think people around you would be open to wearing second-hand clothes? | Identify social perceptions about second-hand clothing. | Confrontational curiosity | Open-ended |
+| Q10: If you knew a more sustainable option existed, would you still buy fast fashion? What would make you switch? | Understand what could drive behavioral change. | Confrontational curiosity | Open-ended |
 
 ## Key Insights & Summary
 Summarize the key takeaways from the interview. Highlight any notable responses, trends, or observations.
