@@ -24,7 +24,7 @@ Each team member conducted at least one interview using techniques from class an
 |-------------|----------------|----------------|
 | Integrante 1 | [Interview 1](./Interview1) | |
 | Integrante 2 | [Interview 2](./Interview2) | |
-| Integrante 3 | [Interview 3](./Interview3) | |
+| Juana Mejia | [Interview 3](./Interview3) | |
 | Integrante 4 | [Interview 4](./Interview4) | |
 | Integrante 5 | [Interview 5](./Interview5) | |
 
