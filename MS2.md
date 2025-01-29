@@ -22,8 +22,8 @@ Each team member conducted at least one interview using techniques from class an
 
 | Team Member  | Interview Link | Problem # |
 |-------------|----------------|----------------|
-| Integrante 1 | [Interview 1](./Interview1) | |
-| Integrante 2 | [Interview 2](./Interview2) | |
+| Pablo Pedreros | [Interview 1](./Interview1) | |
+| Maria Alejandra Lizarazo | [Interview 2](./Interview2) | |
 | Juana Mejia | [Interview 3](./Interview3) | |
 | Integrante 4 | [Interview 4](./Interview4) | |
 | Integrante 5 | [Interview 5](./Interview5) | |
