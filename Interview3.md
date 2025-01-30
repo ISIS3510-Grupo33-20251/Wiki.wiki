@@ -4,7 +4,7 @@
 - **Interviewer:** Juana Mejia
 - **Interviewee:** Manuel Mejia
 - **Date:** [2025-01-28]
-- **Duration:** [9 minutes]
+- **Duration:** [6:23 minutes]
 - **Topic:** [Brief description of the interview topic]
 
 ## Interview Structure
@@ -24,7 +24,10 @@ Below is the structure of the interview, including the questions asked and their
 | Q9: What features would you like to see in a campus map app? (crowd indicators, event locations, building locations, places to study) | Find the preferences of which features might be the most useful | Confrontational Curiosity | Open question | 
 
 ## Key Insights & Summary
-Summarize the key takeaways from the interview. Highlight any notable responses, trends, or observations.
+1. The university has a problem with the names of the buildings, making it difficult for new students to find their classrooms. 
+2. A big problem for mobility across the campus is that there are not enough existing tools to find your way. For example, signs to find a building are very few or confusing. 
+3. The given solution would be useful for people that are new to the campus because they are not yet used to the layout. 
+4. The problem is not severe enough or generates that much trouble for students, so an app that solves it would not be used a lot. 
 
 ## Audio & Transcript
 - **Required:** One of the following options must be included:
