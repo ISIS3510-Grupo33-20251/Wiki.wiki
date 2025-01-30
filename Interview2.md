@@ -57,10 +57,17 @@ Summarize the key takeaways from the interview, highlighting any notable respons
 
 | Situation | What | How | Why |
 |-----------|------|-----|-----|
-| 1 | [Description] | [How it occurred] | [Reasoning] |
-| 2 | [Description] | [How it occurred] | [Reasoning] |
-| 3 | [Description] | [How it occurred] | [Reasoning] |
-| 4 | [Description] | [How it occurred] | [Reasoning] |
+| **1. Forgetting deadlines due to disorganization** | Tomás missed a deadline because he thought the assignment was due at 11:59 PM, but it was actually due at 10 PM. | He realized the mistake at 9:30 PM when a friend mentioned it in a group chat, and he had to rush through the work. | He didn't check his schedule beforehand and lacked a reliable reminder system to notify him of the correct due time. |
+| **2. Difficulty tracking grades and calculating final scores** | Tomás struggles to figure out what grade he needs on his final exam to pass a class. | His university has a platform that allows grade tracking, but it resets every time he logs in, requiring him to re-enter data. | The platform lacks user-friendly features that store his progress automatically, making the process tedious. |
+| **3. Inefficient study planning** | Tomás does not plan his study sessions in advance. | He studies only when he feels it is necessary or when an exam is coming up. | He lacks a structured schedule, and his workload varies, making it hard to set fixed study sessions. |
+| **4. Challenges coordinating study sessions with friends** | Tomás finds it difficult to compare his free time with his friends' schedules. | They currently text each other back and forth to manually figure out when they are all available. | There is no centralized way to view overlapping free time, leading to delays and frustration when trying to set up study groups. |
+| **5. Ignoring reminders due to overload** | Tomás sets up reminders for deadlines but sometimes ignores them. | He uses his phone’s default reminder app, but since he sets many alerts, he starts disregarding them. | The notifications become overwhelming, and he doesn’t differentiate between important and less urgent tasks. |
+| **6. Losing or misplacing class notes** | Tomás struggles to keep his notes organized across different subjects. | He stores them in multiple folders on his laptop, making it difficult to find the right document when needed. | There is no centralized system to categorize and retrieve notes efficiently. |
+| **7. Forgetting classroom locations at the start of the semester** | Tomás sometimes doesn’t remember where his classes are located, especially during his first semester. | He had to check emails or log into the university platform each time he forgot a classroom, which was frustrating. | Since he was new to campus, he didn’t know the buildings well and had no tool to help him quickly find his classrooms. |
+| **8. Struggling to balance extracurricular activities with academic responsibilities** | Tomás finds it difficult to balance academic work with club meetings and sports practice. | He often prioritizes urgent assignments over extracurricular activities, leading to inconsistent participation in clubs. | He lacks an integrated scheduling system that considers both academic and personal commitments. |
+| **9. Difficulty submitting assignments on time due to distractions** | Tomás sometimes gets distracted and forgets to submit assignments on time. | He starts working on them but loses track of time and misses submission deadlines. | There are no strong reminders or study focus tools in place to keep him on track. |
+| **10. Uncertainty about class workload and deadlines at the beginning of the semester** | Tomás feels overwhelmed at the start of the semester because he doesn’t know what to expect in terms of workload. | He waits until professors provide syllabus details, but he doesn’t consolidate them into a structured plan. | He doesn’t have a tool that aggregates and organizes class syllabi into an actionable timeline. |
+
 
 ## Additional Notes  
 Include any other insights, reflections, or relevant details from the interview.
