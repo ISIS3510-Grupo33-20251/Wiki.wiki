@@ -11,12 +11,17 @@
 Below is the structure of the interview, including the questions asked and their purpose.
 
 ### Questions & Purpose
-| Question | Purpose |
+| Question | Purpose | Type | Format |
 |----------|---------|
-| Q1:  Have you ever faced difficulties navigating the campus?  | Understand the pain points that students face when they have to navigate the campus and find a new place.|
-| Q2: What are the most challenging places to find on campus? (study spots, cafeterias, coffee places, classrooms) | Identify the main areas where students need the most assistance.  |
-| Q3: Would an interactive campus map with real-time navigation be useful for you? Why or why not?| Find out how useful and interesting an interactive map may be  |
-| Q4: What features would you like to see in a campus map app? (crowd indicators, event locations, building locations, places to study) | Find the preferences of which features might be the most useful |
+| Q1:  Have you ever faced difficulties navigating the campus?  | Understand the pain points that students face when they have to navigate the campus and find a new place.| General Curiosity | Closed |
+| Q2: Can you describe that experience? | Expand on the experience mentioned on the previous question | General Curiosity | Open/ follow up question |
+| Q3: How do you usually find your way around campus? | Understand current navigation methods and their effectiveness | General Curiosity | Open| 
+| Q4: What are the most challenging places to find on campus? (study spots, cafeterias, coffee places, classrooms) | Identify the main areas where students need the most assistance. | General Curiosity | Open |
+| Q5: Have you ever been late to class or an event because you couldn’t find the right building or room? | Determine if the problem has caused real inconvenience for students | Focused Curiosity | Open  question |
+| Q6: Do you think the university provides enough resources (signs, maps, digital tools) to help students navigate the campus? | Establish how helpful the existing resources are | Focused Curiosity | Open  question |
+| Q7: Would an interactive campus map with real-time navigation be useful for you? | Find out how useful and interesting an interactive map may be  | Confrontational | Closed |
+| Q8: Why? Or Why not? | Find out if the subject would use the app in the long run | Follow up | Open |
+| Q9: What features would you like to see in a campus map app? (crowd indicators, event locations, building locations, places to study) | Find the preferences of which features might be the most useful | Confrontational |Open question | 
 
 ## Key Insights & Summary
 Summarize the key takeaways from the interview. Highlight any notable responses, trends, or observations.
