@@ -4,7 +4,7 @@
 
 **María:** Hi Tomás, thank you for taking the time to do this interview. Today, we’ll be talking about academic organization and your thoughts on a mobile app designed to help students manage their schedules. Let’s get started!  
 
-**Tomás:** Hi María, thank you for taking me into account. Sounds like an interesting topic.  
+**Tomás:** Hi María, thank you for taking me into account.
 
 ---
 
