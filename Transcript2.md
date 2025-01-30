@@ -4,7 +4,7 @@
 
 **María:** Hi Tomás, thank you for taking the time to do this interview. Today, we’ll be talking about academic organization and your thoughts on a mobile app designed to help students manage their schedules. Let’s get started!  
 
-**Tomás:** Hi María, thank you for taking me into account.
+**Tomás:** Hi María, thank you for taking me into account. Sounds like an interesting topic.  
 
 ---
 
@@ -82,47 +82,35 @@
 
 ---
 
-### **Q10: Do you think it’s easy to keep track of your academic progress (grades, assignments, etc.)? (Yes/No)**  
+### **Q10: Have you ever had trouble finding your classroom, especially at the beginning of a semester? (Yes/No)**  
 
-**Tomás:** Not really.  
+**Tomás:** Yes, especially in my first semester.  
 
-### **Q10.1: Would you find it helpful if an app allowed you to input your grades and calculate your final score in real time?**  
+### **Q10.1: How do you currently find your classrooms, and would a campus map feature be useful?**  
+
+**Tomás:** In my first semester, I had no idea where anything was. I had to ask people all the time or look it up on Google Maps, but some buildings had weird entrances, so it wasn’t always accurate. A feature that shows exactly where my class is located, with the entrance points, would have been really useful back then. Even now, when I have classes in buildings I haven’t been to before, I still have to check my email or the university website to find out where they are. If an app had this information ready, it would save a lot of time.  
+
+---
+
+### **Q11: Would you find it helpful if an app allowed you to input your grades and calculate your final score in real time?**  
 
 **Tomás:** Yes! That would be awesome. Sometimes I have no idea what grade I need on my final exam to pass a class, so having a calculator that does that for me would make things much easier.  
 
-### **Q10.2: How do you currently check your grades and plan your final scores?**  
+### **Q11.1: How do you currently check your grades and plan your final scores?**  
 
 **Tomás:** My university has a web platform that lets you check your progress in a course and estimate the grade you need on the final exam. However, every time I want to check, I have to re-enter the data because it resets, which makes it kind of annoying. If an app could store my grades and automatically update my required score, that would be way more convenient.  
 
 ---
 
-### **Q11: Would you prefer an app that integrates with existing platforms like Google Calendar or your university system? (Yes/No)**  
+### **Q12: Would you prefer an app that integrates with existing platforms like Google Calendar or your university system? (Yes/No)**  
 
 **Tomás:** Yes, definitely.  
 
 ---
 
-### **Q12: What would make you more likely to integrate an app like this into your daily routine?**  
+### **Q13: What would make you more likely to integrate an app like this into your daily routine?**  
 
 **Tomás:** It would have to be simple and quick to use. If it requires too much effort to set up, I’d probably stop using it after a while. Also, if it could sync automatically with my university’s system, that would be a big plus.  
-
----
-
-### **Q13: What concerns, if any, would you have about using an app like this?**  
-
-**Tomás:** Privacy would be a concern. If the app requires too much personal information or shares my data, I’d be hesitant to use it.  
-
----
-
-### **Q14: Do you think students at your university would benefit from this app? Why or why not?**  
-
-**Tomás:** Yeah, I think so. A lot of people I know struggle with managing their time and keeping track of deadlines. If the app is well-designed and easy to use, I think students would adopt it quickly.  
-
----
-
-### **Q15: What would be the ideal way to introduce this app to students?**  
-
-**Tomás:** I think social media would be the best way. If students see their friends using it, they’ll be more likely to try it out. Also, if the university officially supports it, that would add credibility.  
 
 ---
 
@@ -130,4 +118,4 @@
 
 **María:** Thank you, Tomás, for sharing your thoughts! Your feedback will be really helpful for understanding how students manage their academic responsibilities and what features would make an app like this useful.  
 
-**Tomás:** No problem! I’d definitely use an app like that if it works well.  
+**Tomás:** No problem! I’d definitely use an app like that if it works well. if it works well.  
