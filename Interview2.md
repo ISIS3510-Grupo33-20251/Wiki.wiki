@@ -12,7 +12,6 @@
 Below is the structure of the interview, including the questions asked and their purpose.  
 
 ### Questions & Purpose  
-
 | Question | Purpose | Type of Question | Format |
 |----------|---------|------------------|--------|
 | **Q1:** How do you currently manage your academic responsibilities (schedules, assignments, notes, etc.)? | Understand their current organization methods and whether they rely on digital or manual tools. | Introduction | Open-ended |
@@ -26,9 +25,12 @@ Below is the structure of the interview, including the questions asked and their
 | **Q7:** Do you usually plan your study sessions in advance? (Yes/No) | Determine their approach to academic planning. | General curiosity | Closed-ended |
 | **Q7.1:** What methods do you use to plan them (or why don’t you plan them)? | Explore their strategies or challenges in planning study sessions. | Probing | Open-ended |
 | **Q8:** Would you use a feature that allows you to compare your free time with friends? (Yes/No) | Evaluate the appeal of collaborative scheduling. | Focused curiosity | Closed-ended |
+| **Q8.1:** In what situations do you think this could be useful for you? | Understand scenarios where this feature would be beneficial. | Probing | Open-ended |
 | **Q9:** Do you rely on reminders for important deadlines? (Yes/No) | Identify if reminders play a role in their academic organization. | General curiosity | Closed-ended |
 | **Q9.1:** How do you currently set up reminders, and what challenges do you face? | Understand their current reminder methods and pain points. | Probing | Open-ended |
 | **Q10:** Do you think it’s easy to keep track of your academic progress (grades, assignments, etc.)? (Yes/No) | Determine if they face difficulties monitoring academic performance. | Problem identification | Closed-ended |
+| **Q10.1:** Would you find it helpful if an app allowed you to input your grades and calculate your final score in real time? | Measure interest in a built-in grade calculator. | Focused curiosity | Closed-ended |
+| **Q10.2:** How do you currently check your grades and plan your final scores? | Identify current habits and challenges in tracking academic progress. | Probing | Open-ended |
 | **Q11:** Would you prefer an app that integrates with existing platforms like Google Calendar or your university system? (Yes/No) | Identify if integration with existing tools is an important factor. | Focused curiosity | Closed-ended |
 | **Q12:** What would make you more likely to integrate an app like this into your daily routine? | Identify factors that could encourage adoption. | Focused curiosity | Open-ended |
 | **Q13:** What concerns, if any, would you have about using an app like this? | Explore potential drawbacks or hesitations. | Probing | Open-ended |
@@ -38,6 +40,7 @@ Below is the structure of the interview, including the questions asked and their
 
 📌 **Note:** Some questions have a follow-up (e.g., Q2.1, Q4.1, Q7.1, etc.) to encourage deeper responses when needed.  
 
+---
 ## Key Insights & Summary  
 Summarize the key takeaways from the interview, highlighting any notable responses, patterns, or unexpected insights.  
 
