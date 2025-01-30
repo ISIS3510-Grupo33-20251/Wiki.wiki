@@ -39,10 +39,10 @@ For each identified situation, describe **what happened, how it happened, and wh
 
 | Situation | What | How | Why |
 |-----------|------|-----|-----|
-| 1 | [Description] | [How it occurred] | [Reasoning] |
-| 2 | [Description] | [How it occurred] | [Reasoning] |
-| 3 | [Description] | [How it occurred] | [Reasoning] |
-| 4 | [Description] | [How it occurred] | [Reasoning] |
+| 1 | Samuel uses a printed calendar to manage his academic tasks and schedule. | He manually writes down his tasks, deadlines, and class schedules on the calendar and crosses off completed tasks. | He finds this method easy to access and sufficient for his basic needs, though he acknowledges it is not optimal. He lacks familiarity with other tools or methods for organization. |
+| 2 |  Samuel faces difficulties in managing his academic responsibilities due to the inefficiency of his current system. | He loses track of his printed schedules, forgets tasks, and has to recreate his plans each semester. | His system is not unified or formal, leading to disorganization and inefficiency. He does not use digital tools or automated systems to streamline the process. |
+| 3 | Samuel struggles to coordinate study sessions with friends due to conflicting schedules. | He communicates via messages or calls to arrange study times, but often faces mismatches in availability, leading to late-night study sessions. | There is no automated or shared system to align schedules, making coordination time-consuming and dependent on individual availability. |
+| 4 | Samuel expresses interest in using a platform to automate and improve his academic organization. | He envisions a tool that can recommend study times, sync schedules with friends, and provide a shared space for study materials. | He finds his current methods inefficient and believes an automated system would save time, reduce stress, and improve collaboration with peers. |
 
 ## Additional Notes
 Include any additional insights, reflections, or details that may be relevant to the interview analysis.
