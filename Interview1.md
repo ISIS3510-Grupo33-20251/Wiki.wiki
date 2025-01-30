@@ -5,7 +5,7 @@
 - **Interviewee:** Valeria Tolosa
 - **Date:** [2025-01-29]
 - **Duration:** [XX minutes]
-- **Topic:** Short interview on the interviewee thoughts on fashion reuse systems, weather or not they use them and what stops them or what would encourage them to start using them.
+- **Topic:** Short interview on the interviewee fashion and shopping habits, thoughts on fashion reuse systems, weather or not they use them and what stops them or what would encourage them to start using them.
 
 ## Interview Structure
 Below is the structure of the interview, including the questions asked and their purpose.
