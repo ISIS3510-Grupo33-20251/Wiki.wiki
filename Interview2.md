@@ -12,6 +12,7 @@
 Below is the structure of the interview, including the questions asked and their purpose.  
 
 ### Questions & Purpose  
+
 | Question | Purpose | Type of Question | Format |
 |----------|---------|------------------|--------|
 | **Q1:** How do you currently manage your academic responsibilities (schedules, assignments, notes, etc.)? | Understand their current organization methods and whether they rely on digital or manual tools. | Introduction | Open-ended |
@@ -31,14 +32,16 @@ Below is the structure of the interview, including the questions asked and their
 | **Q10:** Do you think it’s easy to keep track of your academic progress (grades, assignments, etc.)? (Yes/No) | Determine if they face difficulties monitoring academic performance. | Problem identification | Closed-ended |
 | **Q10.1:** Would you find it helpful if an app allowed you to input your grades and calculate your final score in real time? | Measure interest in a built-in grade calculator. | Focused curiosity | Closed-ended |
 | **Q10.2:** How do you currently check your grades and plan your final scores? | Identify current habits and challenges in tracking academic progress. | Probing | Open-ended |
-| **Q11:** Would you prefer an app that integrates with existing platforms like Google Calendar or your university system? (Yes/No) | Identify if integration with existing tools is an important factor. | Focused curiosity | Closed-ended |
-| **Q12:** What would make you more likely to integrate an app like this into your daily routine? | Identify factors that could encourage adoption. | Focused curiosity | Open-ended |
-| **Q13:** What concerns, if any, would you have about using an app like this? | Explore potential drawbacks or hesitations. | Probing | Open-ended |
-| **Q14:** Do you think students at your university would benefit from this app? Why or why not? | Gauge the broader demand and applicability of the app. | General curiosity | Open-ended |
-| **Q15:** What would be the ideal way to introduce this app to students? (e.g., university promotion, word of mouth, social media) | Gather insights on marketing and adoption strategies. | Focused curiosity | Open-ended |
-| **Q16:** From what we talked about, you mentioned [summary of key points], is that correct? | Validate responses and allow for clarification. | Checking | Dynamic/Paraphrased |
+| **Q11:** Have you ever had trouble finding your classroom, especially at the beginning of a semester? (Yes/No) | Identify if students face difficulties navigating campus. | Focused curiosity | Closed-ended |
+| **Q11.1:** How do you currently find your classrooms, and would a campus map feature be useful? | Understand their current method and assess demand for a navigation feature. | Probing | Open-ended |
+| **Q12:** Would you prefer an app that integrates with existing platforms like Google Calendar or your university system? (Yes/No) | Identify if integration with existing tools is an important factor. | Focused curiosity | Closed-ended |
+| **Q13:** What would make you more likely to integrate an app like this into your daily routine? | Identify factors that could encourage adoption. | Focused curiosity | Open-ended |
+| **Q14:** What concerns, if any, would you have about using an app like this? | Explore potential drawbacks or hesitations. | Probing | Open-ended |
+| **Q15:** Do you think students at your university would benefit from this app? Why or why not? | Gauge the broader demand and applicability of the app. | General curiosity | Open-ended |
+| **Q16:** What would be the ideal way to introduce this app to students? (e.g., university promotion, word of mouth, social media) | Gather insights on marketing and adoption strategies. | Focused curiosity | Open-ended |
+| **Q17:** From what we talked about, you mentioned [summary of key points], is that correct? | Validate responses and allow for clarification. | Checking | Dynamic/Paraphrased |
 
-📌 **Note:** Some questions have a follow-up (e.g., Q2.1, Q4.1, Q7.1, etc.) to encourage deeper responses when needed.  
+📌 **Note:** Some questions have a follow-up (e.g., Q2.1, Q4.1, Q7.1, etc.) to encourage deeper responses when needed.
 
 ---
 ## Key Insights & Summary  
