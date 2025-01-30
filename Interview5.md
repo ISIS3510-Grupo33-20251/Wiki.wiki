@@ -5,7 +5,7 @@
 - **Interviewee:** Samuel Goncalves
 - **Date:** 2025-01-29
 - **Duration:** 8 minutes
-- **Topic:** [Brief description of the interview topic]
+- **Topic:** Academic Organization
 
 ## Interview Structure
 Below is the structure of the interview, including the questions asked and their purpose.
