@@ -49,6 +49,8 @@ Summarize the key takeaways from the interview, highlighting any notable respons
   - [Link to full interview audio] **or**  
   - [Link to interview transcript]  
 
+[Transcript](./Transcript2)
+
 ## Identified Situations (What, How, Why)  
 
 | Situation | What | How | Why |
