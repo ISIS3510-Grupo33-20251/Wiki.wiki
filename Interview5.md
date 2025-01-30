@@ -32,7 +32,7 @@ Summarize the key takeaways from the interview. Highlight any notable responses,
 ## Audio & Transcript
 - **Required:** One of the following options must be included:
   - [Interview Audio](https://voca.ro/1gLAlxUNUWeV) **or**  
-  - [Link to interview transcript]
+  - [Link to interview transcript in english](https://github.com/ISIS3510-Grupo33-20251/Wiki/blob/31169ac911ffe1c3f92c37d56a959c99bc084626/interview%20Nicolas%20Ruiz%20en.docx)
 
 ## Identified Situations (What, How, Why)
 For each identified situation, describe **what happened, how it happened, and why it happened**.
