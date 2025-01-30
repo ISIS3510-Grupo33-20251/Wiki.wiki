@@ -47,9 +47,8 @@ Summarize the key takeaways from the interview, highlighting any notable respons
 ## Audio & Transcript  
 - **Required:** One of the following options must be included:  
   - [Link to full interview audio] **or**  
-  - [Link to interview transcript]  
+  - [Link to interview transcript](./Transcript2) 
 
-[Transcript](./Transcript2)
 
 ## Identified Situations (What, How, Why)  
 
