@@ -4,7 +4,7 @@
 - **Interviewer:** Nicolás Ruiz
 - **Interviewee:** Samuel Goncalves
 - **Date:** 2025-01-29
-- **Duration:** [XX minutes]
+- **Duration:** 8 minutes
 - **Topic:** [Brief description of the interview topic]
 
 ## Interview Structure
