@@ -12,7 +12,7 @@ Below is the structure of the interview, including the questions asked and their
 
 ### Questions & Purpose
 | Question | Purpose | Type | Format |
-|----------|---------|
+|----------|---------|----------|---------|
 | Q1:  Have you ever faced difficulties navigating the campus?  | Understand the pain points that students face when they have to navigate the campus and find a new place.| General Curiosity | Closed |
 | Q2: Can you describe that experience? | Expand on the experience mentioned on the previous question | General Curiosity | Open/ follow up question |
 | Q3: How do you usually find your way around campus? | Understand current navigation methods and their effectiveness | General Curiosity | Open| 
