@@ -46,6 +46,7 @@ Below is the structure of the interview, including the questions asked and their
 ---
 ## Key Insights & Summary  
 Summarize the key takeaways from the interview, highlighting any notable responses, patterns, or unexpected insights.  
+[SUMMARY](https://github.com/ISIS3510-Grupo33-20251/Wiki/blob/main/Summary%20Interview%202)
 
 ## Audio & Transcript  
 - **Required:** One of the following options must be included:  
