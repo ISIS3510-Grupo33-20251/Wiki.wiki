@@ -3,7 +3,7 @@
 ## Interview Details
 - **Interviewer:** Pablo Pedreros
 - **Interviewee:** Cecilia Guren
-- **Date:** [2025-01-29]
+- **Date:** 2025-01-29
 - **Duration:** 20 minutes
 - **Topic:** Short interview on the interviewee fashion and shopping habits, thoughts on fashion reuse systems, weather or not they use them and what stops them or what would encourage them to start using them.
 
