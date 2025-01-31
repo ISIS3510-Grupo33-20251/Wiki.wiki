@@ -32,6 +32,7 @@ Below is the structure of the interview, including the questions asked and their
 3. The given solution would be useful for people that are new to the campus because they are not yet used to the layout. 
 4. The problem is not severe enough or generates that much trouble for students, so an app that solves it would not be used a lot. 
 
+[Interview Summary ](https://drive.google.com/file/d/1geSV1cBKO0n2XdUGObgyXRMAL8Gl-UI6/view?usp=sharing)
 ## Audio & Transcript
 - **Required:** One of the following options must be included:
   -  [Full interview Audio](https://drive.google.com/file/d/1na0UfnvZzOc63j9Tju6noR3E0RG6VaNC/view?usp=sharing)
