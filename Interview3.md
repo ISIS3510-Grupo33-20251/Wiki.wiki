@@ -43,9 +43,9 @@ For each identified situation, describe **what happened, how it happened, and wh
 | Situation | What | How | Why |
 |-----------|------|-----|-----|
 | 1. He is trying to find their classroom but gets lost| He is looking for a specific building or room but he cant find it | They get confused, they feel frustrated and the continue to look at the bad resolution map but cant identify which is which| The building names are very unclear, most are only known by a letter, there are no visible signs or maps to guide them. |
-| 2. He is trying to find a place to study| He needs a quiet spot to focus but the library is full and he doesn't know other places.  | He feels indecisive an annoyed because he has to walk around the campus until he finds a place | There is no way of knowing if a place is crowded or to find a different alternative to study. |
-| 3. He is late for an important lecture | He was heading to a new classroom but took a wrong turn and got lost along  the way | [How it occurred] | [Reasoning] |
-| 4 | [Description] | [How it occurred] | [Reasoning] |
+| 2. He is trying to find a place to study| He needs a quiet spot to focus but the library is full and he doesn't know other places.  | He feels indecisive an annoyed because he has to walk around the campus until he finds a place. | There is no way of knowing if a place is crowded or to find a different alternative to study. |
+| 3. He is late for an important lecture | He was heading to a new classroom but took a wrong turn and got lost| As he is walking around he doesn't see signs or directions on the best way to get to his building so he takes a longer route | The university lacks directions and signs, making people guess the best route to another place, but that might not be the most optimal route to go there |
+| 4. He wants to attend an event but he doesn't know where it is | He saw an event announcement but he is struggling to find the location.  | He knows that if he is late he wont be able to get in, but the email mentioned a building he has never seen before, he may feel discouraged and decide not to go|  The event detail doesn't include a clear map or navigation tool, making it difficult to find. |
 
 ## Additional Notes
 Include any additional insights, reflections, or details that may be relevant to the interview analysis.
