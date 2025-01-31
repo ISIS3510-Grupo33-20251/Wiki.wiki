@@ -10,6 +10,8 @@
 ## Interview Structure
 Below is the structure of the interview, including the questions asked and their purpose.
 
+Samuel, an Engineering student at Universidad de Los Andes, currently relies on printed calendars and the university platform to manage his academic tasks, schedules, and materials, but finds this system inefficient due to its lack of formality and frequent need for re-planning. He faces challenges in coordinating study sessions with friends due to conflicting schedules and desires a more automated solution that could recommend study times, allow shared schedules, and centralize study materials. Samuel is open to adopting a new platform that streamlines academic organization, emphasizing the need for user-friendly tools that automate scheduling and improve collaboration, highlighting a clear opportunity for innovative solutions to address these common student pain points.
+
 ### Questions & Purpose
 | Question | Purpose |
 |----------|---------|
