@@ -13,7 +13,7 @@ List the four problems identified in O1:
 - Problem 1: Academic Organization
 - Problem 2: Clothes in Bogotá (reuse)
 - Problem 3: Campus Interactive Map Application
-- Problem 4: Los Andes Parking App
+- Problem 4: Personalized Learning for Students
 
 (*Failure to include this section results in a grade of 0.*)
 
