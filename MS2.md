@@ -46,6 +46,10 @@ Deliver **at least 2 journey maps** based on observational methodologies from O1
   - Images, photos, sketches
   - Reflection of data collected from interviews
 
+Costumer Journey Map: Academic Organization
+![Ivory Pastel Orange Modern Gradient Customer Journey Map Graph (3)](https://github.com/user-attachments/assets/24a4ddb0-b6d0-4b36-8224-308d8651d57b)
+
+
 ## Brainstorming Process & Solutions (1 Point)
 Describe the **brainstorming process (C2)** and the derived **solution(s)**:
 1. **Methodology followed**
