@@ -1,8 +1,8 @@
-# Interview [X]
+# Interview 1
 
 ## Interview Details
 - **Interviewer:** Pablo Pedreros
-- **Interviewee:** Valeria Tolosa
+- **Interviewee:** Cecilia Guren
 - **Date:** [2025-01-29]
 - **Duration:** [XX minutes]
 - **Topic:** Short interview on the interviewee fashion and shopping habits, thoughts on fashion reuse systems, weather or not they use them and what stops them or what would encourage them to start using them.
@@ -33,19 +33,15 @@ Below is the structure of the interview, including the questions asked and their
 Summarize the key takeaways from the interview. Highlight any notable responses, trends, or observations.
 
 ## Audio & Transcript
-- **Required:** One of the following options must be included:
-  - [Link to full interview audio] **or**  
-  - [Link to interview transcript]
+- [Audio] (https://drive.google.com/file/d/1wde-irDElbvwCvex4YY3QGMOpczuXzMs/view?usp=sharing)
 
 ## Identified Situations (What, How, Why)
 For each identified situation, describe **what happened, how it happened, and why it happened**.
 
 | Situation | What | How | Why |
 |-----------|------|-----|-----|
-| 1 | [Description] | [How it occurred] | [Reasoning] |
-| 2 | [Description] | [How it occurred] | [Reasoning] |
-| 3 | [Description] | [How it occurred] | [Reasoning] |
-| 4 | [Description] | [How it occurred] | [Reasoning] |
+| 1 | She's buying new clothes at Zara | She's happy and relaxed, it was easy to get there and she knows she will find what she's looking for | The store is easy to find, the prices are cheap and she knows the products are of good quality |
+| 2 | She's not using a nice piece of clothe anymore and she wants to sell it but can't find the time | She's feels lazy to put time into selling the piece, she's frustrated because it would take her too many time, she doesn't know where to do it | The resources or shops where she can sell her clothes are not well known or accessible. It takes too much time to get to an unknown place put her piece for sale. She doesn't know anyone who could be interested in buying/swapping them |
+| 3 | She donates the clothes that she's no longer using through the first website that she found | She's worried because she doesn't know where her clothes are going, she is afraid they are going to be re-sold | It is hard to find the organizations to do donations directly, she doesn't enough time for that and the website that she found picks her clothes up at her house |
+| 4 | She needs a white shirt urgently and orders it through the Zara webpage | She's relieved she found her shirt and confident is going to arrive quickly | She wasn't sure if she would find the piece at a second hand store, she didn't have time to go search for it and was in a rush, Zara offered a next day shipping for her piece |
 
-## Additional Notes
-Include any additional insights, reflections, or details that may be relevant to the interview analysis.
