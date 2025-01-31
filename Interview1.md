@@ -4,7 +4,7 @@
 - **Interviewer:** Pablo Pedreros
 - **Interviewee:** Cecilia Guren
 - **Date:** [2025-01-29]
-- **Duration:** [XX minutes]
+- **Duration:** 20 minutes
 - **Topic:** Short interview on the interviewee fashion and shopping habits, thoughts on fashion reuse systems, weather or not they use them and what stops them or what would encourage them to start using them.
 
 ## Interview Structure
@@ -33,7 +33,7 @@ Below is the structure of the interview, including the questions asked and their
 Summarize the key takeaways from the interview. Highlight any notable responses, trends, or observations.
 
 ## Audio & Transcript
-- [Audio] (https://drive.google.com/file/d/1wde-irDElbvwCvex4YY3QGMOpczuXzMs/view?usp=sharing)
+- [Audio](https://drive.google.com/file/d/1wde-irDElbvwCvex4YY3QGMOpczuXzMs/view?usp=sharing)
 
 ## Identified Situations (What, How, Why)
 For each identified situation, describe **what happened, how it happened, and why it happened**.
