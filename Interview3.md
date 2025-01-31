@@ -10,6 +10,8 @@
 ## Interview Structure
 Below is the structure of the interview, including the questions asked and their purpose.
 
+
+
 ### Questions & Purpose
 | Question | Purpose | Type | Format |
 |----------|---------|----------|---------|
