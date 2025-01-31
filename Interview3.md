@@ -5,11 +5,12 @@
 - **Interviewee:** Manuel Mejia
 - **Date:** [2025-01-28]
 - **Duration:** [6:23 minutes]
-- **Topic:** [Brief description of the interview topic]
+- **Topic:** 
+The purpose of this interview is to explore the challenges that students face when they are navigating the campus. One of the objectives is to know the actual methods that students use to know where they are, the biggest difficulties when looking/ going to a location and the most useful features for a possible digital solution. It allows us to evaluate the need for an interactive map app and how useful would it be to students. 
+
 
 ## Interview Structure
 Below is the structure of the interview, including the questions asked and their purpose.
-
 
 
 ### Questions & Purpose
@@ -35,6 +36,7 @@ Below is the structure of the interview, including the questions asked and their
 - **Required:** One of the following options must be included:
   - [Link to full interview audio] **or**  
   - [Link to interview transcript]
+
 
 ## Identified Situations (What, How, Why)
 For each identified situation, describe **what happened, how it happened, and why it happened**.
