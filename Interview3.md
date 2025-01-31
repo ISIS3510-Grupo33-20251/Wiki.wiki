@@ -42,9 +42,9 @@ For each identified situation, describe **what happened, how it happened, and wh
 
 | Situation | What | How | Why |
 |-----------|------|-----|-----|
-| 1 | [Description] | [How it occurred] | [Reasoning] |
-| 2 | [Description] | [How it occurred] | [Reasoning] |
-| 3 | [Description] | [How it occurred] | [Reasoning] |
+| 1. He is trying to find their classroom but gets lost| He is looking for a specific building or room but he cant find it | They get confused, they feel frustrated and the continue to look at the bad resolution map but cant identify which is which| The building names are very unclear, most are only known by a letter, there are no visible signs or maps to guide them. |
+| 2. He is trying to find a place to study| He needs a quiet spot to focus but the library is full and he doesn't know other places.  | He feels indecisive an annoyed because he has to walk around the campus until he finds a place | There is no way of knowing if a place is crowded or to find a different alternative to study. |
+| 3. He is late for an important lecture | He was heading to a new classroom but took a wrong turn and got lost along  the way | [How it occurred] | [Reasoning] |
 | 4 | [Description] | [How it occurred] | [Reasoning] |
 
 ## Additional Notes
