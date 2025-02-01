@@ -39,7 +39,7 @@ Summarize the key takeaways from the interview. Highlight any notable responses,
 ## Audio & Transcript
 - **Required:** One of the following options must be included:
   - [Link to full interview audio] **or**  
-  - [Link to interview transcript]
+  - [[Link to interview transcript]](https://github.com/ISIS3510-Grupo33-20251/Wiki/wiki/Transcript-I4)
 
 ## Identified Situations (What, How, Why)
 For each identified situation, describe **what happened, how it happened, and why it happened**.
