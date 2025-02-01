@@ -66,3 +66,6 @@ Create and describe a **prototype video** of the solution (blueprint) based on b
     - [Article: The Anatomy of Prototypes](https://doi.org/10.1145/1375761.1375762)
     - [Low vs. High-Fidelity Prototyping](https://www.protopie.io/blog/low-fidelity-vs-high-fidelity-prototyping)
 
+Solution Prototype Video: https://www.youtube.com/watch?v=GbSLKIe-7tQ
+
+
