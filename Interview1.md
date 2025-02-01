@@ -31,6 +31,7 @@ Below is the structure of the interview, including the questions asked and their
 
 ## Key Insights & Summary
 Summarize the key takeaways from the interview. Highlight any notable responses, trends, or observations.
+- [Summary]()
 
 ## Audio & Transcript
 - [Audio](https://drive.google.com/file/d/1wde-irDElbvwCvex4YY3QGMOpczuXzMs/view?usp=sharing)
