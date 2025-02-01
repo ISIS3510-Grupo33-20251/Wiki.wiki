@@ -36,6 +36,8 @@ Summarize the key takeaways from the interview. Highlight any notable responses,
   - [Interview Audio](https://github.com/ISIS3510-Grupo33-20251/Wiki/blob/6f350b6f03af61c3dbca2dc71b5916a7791b7215/Interview%20Nicolas%20Ruiz.m4a) **or**  
   - [Link to interview transcript in english](https://github.com/ISIS3510-Grupo33-20251/Wiki/blob/31169ac911ffe1c3f92c37d56a959c99bc084626/interview%20Nicolas%20Ruiz%20en.docx)
 
+  - [Link interview summary](https://github.com/ISIS3510-Grupo33-20251/Wiki/blob/0452832917179630f01ed8c3c1ead14e9aca203e/Interview%205%20summary.m4a)
+
 ## Identified Situations (What, How, Why)
 For each identified situation, describe **what happened, how it happened, and why it happened**.
 
