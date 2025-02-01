@@ -29,7 +29,7 @@ Each team member conducted at least one interview using techniques from class an
 | Nicolas Ruiz | [Interview 5](./Interview5) | 1 |
 
 ## Interview Summary (2 Points)
-https://github.com/ISIS3510-Grupo33-20251/Wiki/blob/main/Interview4Summary.opus
+
 
 ## Identified Situations (2 Points)
 For each interview, identify **4 complete situations** using the **What, How, Why** methodology from O1.
