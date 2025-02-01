@@ -49,6 +49,8 @@ Deliver **at least 2 journey maps** based on observational methodologies from O1
 Costumer Journey Map: Academic Organization
 ![Ivory Pastel Orange Modern Gradient Customer Journey Map Graph (3)](https://github.com/user-attachments/assets/24a4ddb0-b6d0-4b36-8224-308d8651d57b)
 
+Costumer Journey Map: Clothing in Bogotá (Reuse)
+![Customer Journey Map](https://github.com/ISIS3510-Grupo33-20251/Wiki/blob/main/ClothingJourneyMap.png)
 
 ## Brainstorming Process & Solutions (1 Point)
 Describe the **brainstorming process (C2)** and the derived **solution(s)**:
