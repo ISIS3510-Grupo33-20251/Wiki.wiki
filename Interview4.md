@@ -34,7 +34,7 @@ Below is the structure of the interview, including the questions asked and their
 | **Q14:** What would be the best way to introduce this app to students? (e.g., university promotion, word of mouth, social media) | Gather insights on effective marketing strategies. | Focused curiosity | Open-ended |
 
 ## Key Insights & Summary
-Summarize the key takeaways from the interview. Highlight any notable responses, trends, or observations.
+[Summarize the key takeaways from the interview. Highlight any notable responses, trends, or observations.](https://github.com/ISIS3510-Grupo33-20251/Wiki/blob/main/Interview4Summary.opus)
 
 ## Audio & Transcript
 - **Required:** One of the following options must be included:
