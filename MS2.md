@@ -29,9 +29,7 @@ Each team member conducted at least one interview using techniques from class an
 | Nicolas Ruiz | [Interview 5](./Interview5) | 1 |
 
 ## Interview Summary (2 Points)
-A single audio summary file (maximum **5 minutes**) containing the most relevant segments from each interview.
-- **Linked Files:** Full audio recordings or transcripts for each interview.
-- No length restrictions for individual audio files.
+https://github.com/ISIS3510-Grupo33-20251/Wiki/blob/main/Interview4Summary.opus
 
 ## Identified Situations (2 Points)
 For each interview, identify **4 complete situations** using the **What, How, Why** methodology from O1.
