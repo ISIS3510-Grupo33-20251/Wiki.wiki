@@ -5,6 +5,7 @@ Welcome to the project wiki! Here you will find all the documentation for each M
 ## Available Micro Sprints
 
 - [MS2 - Design Thinking Process Practice](./MS2)
+- 
 
 
 ## Navigation
