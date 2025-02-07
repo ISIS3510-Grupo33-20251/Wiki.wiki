@@ -1,0 +1,1 @@
+<img src="https://raw.githubusercontent.com/ISIS3510-Grupo33-20251/Wiki/refs/heads/main/Persona%201.svg?sanitize=true">
