@@ -1,0 +1,1 @@
+![Empathy map Nicolas Ruiz_2025-02-07_22-55-00](https://github.com/user-attachments/assets/e11b7aa9-7bae-494c-bb67-63144ed99862)
