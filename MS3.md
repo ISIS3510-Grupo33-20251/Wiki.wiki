@@ -37,7 +37,7 @@ We analyzed the **problem** and followed a structured approach to **select the b
 
 ---
 
-### **3. XY Empathy Maps (2 Points)**  
+### **3. 5 Empathy Maps (2 Points)**  
 We created **empathy maps** to better understand different types of users.  
 
 | User Type | Empathy Map Link |
@@ -57,7 +57,7 @@ We created **empathy maps** to better understand different types of users.
 
 ---
 
-### **4. YX Personas (3 Points)**  
+### **4. 2 Personas (3 Points)**  
 We identified key **personas** to represent different types of users.  
 
 | Persona Name | Persona Description Link |
