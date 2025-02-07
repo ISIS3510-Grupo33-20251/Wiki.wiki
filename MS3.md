@@ -76,7 +76,7 @@ We identified key **personas** to represent different types of users.
 ---
 
 ### **5. Solution Description (3 Points)**  
-We provided a high-level **description of the selected solution**.  
+Our solution is named UniVerse, an all-in-one organization apps that help users manage their time, organize their tasks and manage their projects, courses and collaboration teams efficiently by combining multiple productivity and study tools into one single platform. The app is designed both for students balancing classes and group projects with social life and professionals handling work deadlines and meetings. UniVerse provides a usable solution to keep everything you need organized in one single place.  
 
 - **General Approach:**  
   - How the solution works.  
