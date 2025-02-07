@@ -78,7 +78,7 @@ We identified key **personas** to represent different types of users.
 ### **5. Solution Description (3 Points)**  
 Our solution is named UniVerse, an all-in-one organization apps that help users manage their time, organize their tasks and manage their projects, courses and collaboration teams efficiently by combining multiple productivity and study tools into one single platform. The app is designed both for students balancing classes and group projects with social life and professionals handling work deadlines and meetings. UniVerse provides a usable solution to keep everything you need organized in one single place.  
 
-## How It Works
+### How It Works
 
 - **Smart Scheduling & Free Time Matching**
    - Users can create their personal schedule by adding classes, meetings, deadlines, and personal tasks.
@@ -100,7 +100,7 @@ Our solution is named UniVerse, an all-in-one organization apps that help users 
    - Users can customize their profile, notification preferences, and workspace settings to match their workflow.
    - Data is **synced across devices**, ensuring accessibility from anywhere.
 
-## How It Solves the Problem
+### How It Solves the Problem
 
 - **Reduces Fragmentation**: Users no longer need separate apps for scheduling, chatting, file sharing, and task management—everything is integrated into one platform.
 - **Improves Time Management**: With scheduling and reminders, users stay on top of tasks and deadlines.
