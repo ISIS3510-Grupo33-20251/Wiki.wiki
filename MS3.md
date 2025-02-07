@@ -28,6 +28,8 @@ We analyzed the **problem** and followed a structured approach to **select the b
 
 - **Problem Statement:**  
   - Detailed explanation of the **selected problem**.  
+University students experience significant changes in a short period and they are not used to the workload which can lead to struggles with academic disorganization. They must deal with scattered resources across different platforms, leading to stress, missing deadlines or last_minute rushing. They have to use multiple apps so that they can have reminders, create a schedule, see deadlines, take notes or  check where their friends are. The lack of integration causes students to waste their time searching for materials and increase procrastination due to poor time management. 
+Additionally, many students face the challenge of balancing their academic life and responsibilities with their social commitments, making them feel overwhelmed and exhausted. Without a way to organize themselves and streamline their workload, they might experience a decrease in productivity, rises in anxiety and difficulties getting good grades. 
 
 - **Decision Process:**  
   - Applied **convergent and divergent thinking strategies**.  
