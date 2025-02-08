@@ -12,14 +12,116 @@ The **Micro Sprint 3 (MS3)** focuses on defining a concrete solution by analyzin
 ## **Deliverable Breakdown**  
 
 ### **1. Brainstorming Process (1 Point)**  
-We conducted a structured brainstorming session to generate multiple ideas and evaluate potential solutions.  
 
-- **Process Description:**  
-  - We applied **brainstorming techniques** learned in class.  
-  - Each team member contributed ideas based on research and user needs.  
-  - We **documented the brainstorming process with screenshots**.  
 
-(*Include evidence such as images, sketches, or mind maps.*)  
+### **Brainstorming Methodology**  
+
+[MIRO-Evidence]()
+
+The brainstorming process followed a **structured approach** using **Divergence & Convergence Strategies** to explore a broad range of ideas before refining them into a final solution.
+
+### **Step 1: Problem Selection**
+After analyzing **interviews, empathy maps, and user feedback**, we identified four major problem areas:
+1. **Academic Organization**
+2. **Clothing Reuse in Bogotá**
+3. **Interactive Campus Map Application**
+4. **Personalized Learning for Students**
+
+To determine which issue was the most impactful, we used a **weighted voting system**, where each team member allocated:
+- **3 points** to their top choice,
+- **2 points** to their second choice, and
+- **1 point** to their third choice.
+
+The **highest-scoring problems** were:
+- **Academic Organization**
+- **Personalized Learning**
+
+Since both problems were closely related—students struggle with **managing deadlines, structuring study sessions, and maintaining a balanced academic workload**—we decided to **combine key elements from both** to create a **comprehensive solution**.
+
+---
+
+### **Step 2: Divergent Thinking – Idea Generation**
+During a **brainstorming session in Miro**, each team member contributed potential **features and solutions**:
+- **A color-coded system** was used to track contributions.
+- No ideas were initially discarded to encourage creativity.
+- The brainstorming focused on **task management, group coordination, study strategies, and adaptive learning techniques**.
+
+Some **initial ideas** included:
+- A **smart calendar** for deadline tracking.
+- A tool to **compare schedules with teammates**.
+- Context-aware notifications that **adjust based on noise level and study environment**.
+- A **recommended study plan** to help structure academic tasks.
+- Time-based reminders to encourage productivity.
+- Gamification elements to encourage engagement (**later deprioritized**).
+
+---
+
+### **Step 3: Convergent Thinking – Feature Selection**
+Once the brainstorming phase was complete, the ideas were categorized into two groups:
+1. **Green Section** – High-impact, feasible features that directly addressed user problems.
+2. **Red Section** – Features that were too complex, required AI integration, or didn’t align well with user needs.
+
+The **final selected features** were:
+
+🔥 **Key Features Selected**
+- 🗓 **Schedule & Tasks:** Weekly planner & task organizer.
+- 📝 **Organized Notes:** Categorized by subject.
+- 📌 **Task Reminders:** Set manual or recurring alerts.
+- 📂 **Shared Documents & Collaboration:** Work in teams.
+- 🎯 **Study Groups & Team Coordination:** Compare schedules.
+- 🔊 **Noise Detection:** Alerts if surroundings are too loud.
+- ⏰ **Time-Based Awareness:** Pre-study reminders & prep.
+- 📅 **Schedule Comparison:** Find the best time for study.
+- ✅ **Recommended Study Plan:** Prioritize tasks efficiently.
+
+---
+
+### **Step 4: Empathy Map Insights and Feature Validation**
+To ensure the selected features align with **real student behaviors and challenges**, we analyzed **Empathy Maps** created during the research phase. The following table maps key insights from **Empathy Maps** to the **selected features**:
+
+| **Empathy Map Insights** | **Selected Feature(s) Addressing the Issue** |
+|-------------------------|-----------------------------------------------|
+| *“I am scared to miss a deadline because I don’t have them in one place.”* | **🗓 Schedule & Tasks**, **📌 Task Reminders** |
+| *“It takes too long to compare schedules with my friends.”* | **📅 Schedule Comparison**, **🎯 Study Groups & Team Coordination** |
+| *“I have so many tabs open with different files and notes for my project.”* | **📂 Shared Documents & Collaboration**, **📝 Organized Notes** |
+| *“I get frustrated switching between different apps just to keep track of classes and notes.”* | **🗓 Schedule & Tasks**, **📝 Organized Notes** |
+| *“I struggle to find structured study plans, so I end up procrastinating.”* | **✅ Recommended Study Plan**, **⏰ Time-Based Awareness** |
+| *“I need somewhere I can manage my work and personal life because I can’t do it in my work calendar.”* | **📅 Schedule Comparison**, **🗓 Schedule & Tasks** |
+| *“I don’t like having to check different apps for grades, deadlines, and notes.”* | **📌 Task Reminders**, **📂 Shared Documents & Collaboration** |
+| *“It’s so hard to find a time where my whole team is available for a meeting.”* | **🎯 Study Groups & Team Coordination**, **📅 Schedule Comparison** |
+| *“I need notifications about deadlines because I often forget about assignments.”* | **📌 Task Reminders**, **✅ Recommended Study Plan** |
+
+By incorporating these **direct insights from the Empathy Maps**, we ensured that the selected features are **relevant and necessary** for solving real student pain points.
+
+---
+
+## **2. Feature Selection Summary**
+### **Final Selected Features & Justification**
+| **Feature** | **Why It Was Chosen?** |
+|------------|------------------------------------------------------|
+| **🗓 Schedule & Tasks** | Helps students keep all deadlines, assignments, and upcoming exams in one place. |
+| **📝 Organized Notes** | Avoids scattered class materials across multiple platforms. |
+| **📌 Task Reminders** | Ensures students don’t miss deadlines and keeps them accountable. |
+| **📂 Shared Documents & Collaboration** | Centralizes academic files for easier access and group work. |
+| **🎯 Study Groups & Team Coordination** | Simplifies scheduling study sessions and aligning availability with teammates. |
+| **🔊 Noise Detection** | Reduces distractions by alerting users when they are in a loud environment. |
+| **⏰ Time-Based Awareness** | Encourages productivity by prompting users to start study sessions. |
+| **📅 Schedule Comparison** | Saves time when organizing study groups and meeting classmates. |
+| **✅ Recommended Study Plan** | Provides a structured roadmap for managing academic responsibilities. |
+
+---
+
+## **3. Conclusion**
+The **brainstorming process** successfully combined **Academic Organization** and **Personalized Learning** into a **comprehensive, user-driven solution**.  
+
+By focusing on:
+- **Task management & scheduling**
+- **Team collaboration & group coordination**
+- **Study optimization & structured learning**
+- **Context-aware notifications & focus tools**
+
+We created an **effective, easy-to-use feature set** that directly addresses the **academic challenges faced by students**.
+ 
 
 ---
 
