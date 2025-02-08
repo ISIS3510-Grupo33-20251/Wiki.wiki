@@ -155,7 +155,7 @@ We created **empathy maps** to better understand different types of users.
 |-----------|-----------------|
 | User 1    | [Empathy Map 1](./EmpathyMap1) |
 | User 2    | [Empathy Map 2](./EmpathyMap2) |
-| User 3    | [Empathy Map 3](Moviles_2025-02-08_01-44-54.pdf) |
+| User 3    | [Empathy Map 3](./EmpathMap3) |
 | User 4    | [Empathy Map 4](./EmpathyMap4) |
 | User 5    | [Empathy Map 5](./EmpathyMap5) |
 
