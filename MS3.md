@@ -77,7 +77,9 @@ The **final selected features** were:
 ---
 
 ### **Step 4: Empathy Map Insights and Feature Validation**
+
 To ensure the selected features align with **real student behaviors and challenges**, we analyzed **Empathy Maps** created during the research phase. The following table maps key insights from **Empathy Maps** to the **selected features**:
+
 
 | **Empathy Map Insights** | **Selected Feature(s) Addressing the Issue** |
 |-------------------------|-----------------------------------------------|
@@ -90,6 +92,11 @@ To ensure the selected features align with **real student behaviors and challeng
 | *“I don’t like having to check different apps for grades, deadlines, and notes.”* | **📌 Task Reminders**, **📂 Shared Documents & Collaboration** |
 | *“It’s so hard to find a time where my whole team is available for a meeting.”* | **🎯 Study Groups & Team Coordination**, **📅 Schedule Comparison** |
 | *“I need notifications about deadlines because I often forget about assignments.”* | **📌 Task Reminders**, **✅ Recommended Study Plan** |
+| *“I need a way to track my progress and see how much I have left to do.”* | **✅ Recommended Study Plan**, **📝 Organized Notes** |
+| *“I waste too much time searching for my class files and notes.”* | **📂 Shared Documents & Collaboration**, **📝 Organized Notes** |
+| *“I get frustrated when I lose track of my study progress.”* | **✅ Recommended Study Plan**, **🗓 Schedule & Tasks** |
+| *“I feel more productive when I have a visual breakdown of my tasks.”* | **🗓 Schedule & Tasks**, **✅ Recommended Study Plan** |
+| *“It would be useful to get reminders when I haven’t checked an important document in a while.”* | **📌 Task Reminders**, **📂 Shared Documents & Collaboration** |
 
 By incorporating these **direct insights from the Empathy Maps**, we ensured that the selected features are **relevant and necessary** for solving real student pain points.
 
