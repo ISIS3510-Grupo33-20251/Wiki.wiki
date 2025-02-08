@@ -183,27 +183,27 @@ We identified key **personas** to represent different types of users.
 (*Each persona includes a detailed description and aligns with empathy maps.*)  
 
 ---
-
+ 
 ### **5. Solution Description (3 Points)**  
 Our solution is named UniVerse, an all-in-one organization apps that help users manage their time, organize their tasks and manage their projects, courses and collaboration teams efficiently by combining multiple productivity and study tools into one single platform. The app is designed both for students balancing classes and group projects with social life and professionals handling work deadlines and meetings. UniVerse provides a usable solution to keep everything you need organized in one single place.  
 
 ### How It Works
 
-- **Smart Scheduling & Free Time Matching**
-   - Users can create their personal schedule by adding classes, meetings, deadlines, and personal tasks.
-   - The app allows users to compare schedules with friends, classmates, or coworkers to find overlapping free time, making it easier to coordinate study sessions or meetings.
+- **Personal Schedule & Free Time Matching**
+   - Users can create their personal schedule by adding classes, meetings, deadlines, personal tasks,.
+   - The app allows users to compare schedules with friends, classmates, or coworkers and who they have overlapping free time with, making it easier to coordinate lunch breaks, study sessions or meetings.
 
 - **Workspaces for Collaboration**
-   - Users can create dedicated workspaces for classes, projects, or work teams.
-   - Within each workspace, members can chat, share files, assign tasks, and track project progress, eliminating the need to switch between multiple apps.
+   - Users can create dedicated workspaces for a specific project, class or work team.
+   - Inside each workspace, members can chat, share files, assign tasks, and track projects progress, eliminating the need to switch between multiple apps.
 
-- **Integrated Task & Project Management**
-   - A built-in **kanban board** helps users organize tasks visually, moving them from "To-Do" to "In Progress" to "Done."
-   - Users can set **reminders and deadlines**, ensuring they never miss an important task.
+- **Integrated Task and Project Management**
+   - Users can use a **kanban board** to organize tasks visually between "Open", "In Progress" and "Done" columns.
+   - Users can set **reminders and deadlines**, to make sure they never miss an important task.
 
-- **Academic & Productivity Tools**
-   - A **grades calculator** helps students track their academic performance and project final scores.
-   - A **flashcards feature** aids in studying, allowing users to create, review, and share learning materials.
+- **Academic and Productivity Tools**
+   - A **grades calculator** to helps students track their grades and be clear about them.
+   - Users can **create flashcard decks** to improve their studying, allowing users to create and share learning materials.
 
 - **Personalized User Experience**
    - Users can customize their profile, notification preferences, and workspace settings to match their workflow.
@@ -211,22 +211,12 @@ Our solution is named UniVerse, an all-in-one organization apps that help users 
 
 ### How It Solves the Problem
 
-- **Reduces Fragmentation**: Users no longer need separate apps for scheduling, chatting, file sharing, and task management—everything is integrated into one platform.
-- **Improves Time Management**: With scheduling and reminders, users stay on top of tasks and deadlines.
-- **Enhances Collaboration**: Workspaces, shared schedules, and chat features allow for smooth teamwork and communication.
-- **Boosts Productivity**: The combination of structured planning tools (kanban, reminders) and academic features (grades calculator, flashcards) helps users stay efficient.
+- **Reduces Fragmentation**: Users no longer need different apps for scheduling, chatting, file sharing, and task management. Everything is integrated into one platform.
+- **Makes Time Management easier**: With scheduling and reminders, users are always aware of tasks and deadlines.
+- **Facilitates Collaboration**: Workspaces, shared schedules, and chat features allow for smooth teamwork and communication.
+- **Boosts Productivity**: The combination of structured planning tools (kanban, reminders) and academic features (grades calculator, flashcards) helps users save time and stay productive.
 
-This solution simplifies daily organization and improves workflow, making it easier for students and professionals to stay focused, productive, and stress-free.
-
-- **General Approach:**  
-  - How the solution works.  
-  - Key features and components.  
-  - Expected impact on users.  
-
-- **Visualization:**  
-  - **Diagrams or mockups** illustrating the concept.  
-
-(*Ensure consistency in formatting and clarity in explanations.*)  
+This solution simplifies daily organization and improves workflow, making it easier for students and professionals to stay focused, productive, and stress-free. 
 
 ---
 
