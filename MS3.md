@@ -16,7 +16,7 @@ The **Micro Sprint 3 (MS3)** focuses on defining a concrete solution by analyzin
 
 ### **Brainstorming Methodology**  
 
-[MIRO-Evidence]()
+[MIRO-Evidence](https://miro.com/welcomeonboard/eU1PWkZNMFloZjhmMUNVQ2YwZTBpdEw3Y2laUlUwUUZiV2JtajB0WngwbDJOZGdYVzNTS1p4ak9vZTNOa0lZRU85TElCMlVrYm41eXQrV0JDQzZsVlBCU0NPOElOVkcxUzRWVkNiWkhIR2dXb1c3WUtuQnR4dTg2Y3RlNFFmbHchZQ==?share_link_id=842982161701)
 
 The brainstorming process followed a **structured approach** using **Divergence & Convergence Strategies** to explore a broad range of ideas before refining them into a final solution.
 
