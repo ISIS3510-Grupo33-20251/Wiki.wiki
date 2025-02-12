@@ -63,16 +63,16 @@ We formulated **10 business questions**, categorized as follows:
 
 | Type | Question |
 |------|----------|
-| Type 1 | [Question 1] |
+| Type 1 | Which is the code feature where the app crashes frequently?|
 | Type 2 | [Question 2] |
 | Type 2 | [Question 3] |
 | Type 2 | [Question 4] |
 | Type 2 | [Question 5] |
-| Type 3 | [Question 6] |
-| Type 3 | [Question 7] |
-| Type 3 | [Question 8] |
+| Type 3 | Which functionalities are being used the least in the app? |
+| Type 3 | Do students prefer to get recommendations on their friends or finding them with their username? |
+| Type 3 | Are students using manual scheduling, or do they prefer automated suggestions? |
 | Type 4 | [Question 9] |
-| Type 5 | [Question 10] |
+| Type 5 | What functionality does the user spend the most time in the app? |
 
 (*Each type follows the course structure. Failure to meet the minimum per type will result in a lower grade.*)  
 
