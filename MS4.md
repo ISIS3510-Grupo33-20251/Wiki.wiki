@@ -39,10 +39,7 @@ We developed an **analytic persona**, which is different from a typical prospect
 We created a **PAS diagram** that illustrates multiple alternatives for addressing the problem.  
 
 **Requirements:**  
-- **At least 12 PAS elements** for groups of 6.  
-- **At least 10 PAS elements** for groups of 5.  
-- **At least 8 PAS elements** for groups of 4.  
-- **At least 6 PAS elements** for groups of 3.  
+- **At least 10 PAS elements** for groups of 5.   
 
 **PAS Diagram:**  
 ![PAS Diagram](./PAS_Diagram.png)  
