@@ -1,0 +1,93 @@
+# MS4 - Problem Definition, Personas, PAS, Context Canvas, Business Questions, and VD Map  
+
+## **Overview**  
+The **Micro Sprint 4 (MS4)** focuses on refining the problem definition, personas, PAS (Problems-Alternative-Solutions), Context Canvas, business questions, and VD Map. This page contains all the required deliverables for MS4.  
+
+### **Deadline:** **February 15th, 5:00 AM**  
+**Deliverable:** The URL of this wiki page in BN.  
+**Total Points:** **10 points**  
+
+---
+
+## **Deliverable Breakdown**  
+
+### **1. Problem and Solution Description (Mandatory, 0 Points)**  
+At the beginning of this page, we provide **two short descriptions**:  
+
+- **Problem Description:**  
+  - *[Insert a concise description of the selected problem]*  
+
+- **Proposed Solution:**  
+  - *[Insert a concise description of the solution addressing the problem]*  
+
+(*Failure to include this section results in a grade of 0.*)  
+
+---
+
+### **2. Analytics Persona (1 Point)**  
+We developed an **analytic persona**, which is different from a typical prospective user.  
+
+| Persona Name | Persona Description Link |
+|-------------|-------------------------|
+| Persona 1   | [Analytics Persona](./AnalyticsPersona) |
+
+(*The persona follows the guidelines specified in Chapter 3 of the course book.*)  
+
+---
+
+### **3. Problems-Alternative-Solutions (PAS) Diagram (2 Points)**  
+We created a **PAS diagram** that illustrates multiple alternatives for addressing the problem.  
+
+**Requirements:**  
+- **At least 12 PAS elements** for groups of 6.  
+- **At least 10 PAS elements** for groups of 5.  
+- **At least 8 PAS elements** for groups of 4.  
+- **At least 6 PAS elements** for groups of 3.  
+
+**PAS Diagram:**  
+![PAS Diagram](./PAS_Diagram.png)  
+
+(*PAS must follow the course guidelines and be properly structured.*)  
+
+---
+
+### **4. Context Canvas (3 Points)**  
+We developed a **Context Canvas** to analyze the environment surrounding the selected problem.  
+
+**Context Canvas:**  
+![Context Canvas](./Context_Canvas.png)  
+
+(*The content follows the structure specified in the course slides and book.*)  
+
+---
+
+### **5. Business Questions (3 Points)**  
+We formulated **10 business questions**, categorized as follows:  
+
+| Type | Question |
+|------|----------|
+| Type 1 | [Question 1] |
+| Type 2 | [Question 2] |
+| Type 2 | [Question 3] |
+| Type 2 | [Question 4] |
+| Type 2 | [Question 5] |
+| Type 3 | [Question 6] |
+| Type 3 | [Question 7] |
+| Type 3 | [Question 8] |
+| Type 4 | [Question 9] |
+| Type 5 | [Question 10] |
+
+(*Each type follows the course structure. Failure to meet the minimum per type will result in a lower grade.*)  
+
+---
+
+### **6. VD Map (1 Point)**  
+We created a **VD Map** that visualizes all **10 business questions** and their data sources.  
+
+**VD Map:**  
+![VD Map](./VD_Map.png)  
+
+- The data sources must be either **obtainable through the designed solution** or **publicly available**.  
+- The VD Map clearly links each business question to relevant data points.  
+
+---
