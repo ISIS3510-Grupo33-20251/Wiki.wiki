@@ -15,7 +15,7 @@ The **Micro Sprint 4 (MS4)** focuses on refining the problem definition, persona
 At the beginning of this page, we provide **two short descriptions**:  
 
 - **Problem Description:**  
-  - *[Insert a concise description of the selected problem]*  
+  University students and professionals struggle with managing their workload and schedule when the resources are scattered across multiple platforms. Students face academic disorganization, while professionals juggle large projects,  and both have to use various tools for scheduling their time, deadlines and documentation. The lack of integration leads to a lot of wasted time, stress and procrastination. Students specifically, struggle to balance academic life with their social one, leading to exhaustion and low productivity, which may be reflected in their grades. 
 
 - **Proposed Solution:**  
   - *[Insert a concise description of the solution addressing the problem]*  
