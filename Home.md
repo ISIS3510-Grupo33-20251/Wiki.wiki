@@ -6,6 +6,7 @@ Welcome to the project wiki! Here you will find all the documentation for each M
 
 - [MS2 - Design Thinking Process Practice](./MS2)
 - [MS3 - Defining a solution](./MS3)
+- [MS4](./MS4)
 
 
 ## Navigation
