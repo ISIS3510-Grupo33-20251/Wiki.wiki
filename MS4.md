@@ -72,7 +72,7 @@ We formulated **10 business questions**, categorized as follows:
 | Type 3 | Do students prefer to get recommendations on their friends or finding them with their username? |
 | Type 3 | Are students using manual scheduling, or do they prefer automated suggestions? |
 | Type 4 | What is the most common time for students to schedule study sessions? |
-| Type 5 | What functionality does the user spend the most time in the app? |
+| Type 5 (types 2 and 3) | What functionality does the user spend the most time in the app? |
 
 (*Each type follows the course structure. Failure to meet the minimum per type will result in a lower grade.*)  
 
