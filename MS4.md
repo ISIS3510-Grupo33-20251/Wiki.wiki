@@ -36,13 +36,20 @@ We developed an **analytic persona**, which is different from a typical prospect
 ---
 
 ### **3. Problems-Alternative-Solutions (PAS) Diagram (2 Points)**  
-We created a **PAS diagram** that illustrates multiple alternatives for addressing the problem.  
+We created a **PAS table** that illustrates multiple problems our users have, how they can address them right now and our solution.  
 
-**Requirements:**  
-- **At least 10 PAS elements** for groups of 5.   
-
-**PAS Diagram:**  
-![PAS Diagram](./PAS_Diagram.png)  
+| Problem | Alternative | Solution |
+|---------|-------------|----------|
+| “I want to know who I can have lunch with right now.” | “I directly ask all my friends, sometimes I have a screenshot of their schedule somewhere in our whatsapp chat. Sometimes I just have lunch by myself.” | A functionality that compares your schedule with your friends' and lets you see which friends share free time slots with you. |
+| “I need to manage tasks, chat, and share files with my group for a group project.” | "We chat through whatsapp, there we assign everyone the tasks and just send a message to the group chat when we are done with a task." | Having virtual workspaces with chat, file sharing, and a kanban board to manage the tasks, so everything is in one place and easy to manage. |
+| “I want to track my grades and calculate my final score to know where I stand at in the course.” | "I use Excel or my phone's calculator, but sometimes I make mistakes or forget to save it so I have to do it again every time." | A grades calculator feature that keeps track of your grades for each course you have registered |
+| "I often forget important deadlines and tasks." | "I write tasks down in my notes, sometimes set alarms or try to remember things, but I still miss deadlines or don't remember what tasks are due first." | A feature that sends reminders to the user about their tasks and deadlines with a custom frequency. |
+| "I need to coordinate meetings with my classmates so we can take decisions check on each other's work." | "I send messages back and forth, wait for replies, and often at least one person has to miss the meeting." | A feature that allows users to propose times, find slots when everyone in the workspace is available and confirm availability in one click. |
+| "I often feel worried about how my teammates tasks are going and if they need any help." | "I ask on our group chat for the project and wait for their response, but they usually take time to respond." | A kanban board feature that helps teams organize tasks by priority and track progress visually by putting tasks in different columns depending on their progress. |
+| "I need a way to quickly find files shared in group projects or classes." | "I scroll through a lot of messages messages on the group chat or search different cloud storage folders, which takes some time.” | A file management feature in every workspace where everyone can upload files for easy access. |
+| Type 3 | Are students using manual scheduling, or do they prefer automated suggestions? |
+| Type 4 | What is the most common time for students to schedule study sessions? |
+| Type 5 (types 2 and 3) | What functionality does the user spend the most time in the app? |
 
 (*PAS must follow the course guidelines and be properly structured.*)  
 
