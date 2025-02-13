@@ -144,6 +144,28 @@ Additionally, many students face the challenge of balancing their academic life 
   - Applied **convergent and divergent thinking strategies**.  
   - Used a **structured method** to evaluate and select the best idea.  
 
+Divergent Thinking: Idea Exploration
+  - Brainstorming sessions were conducted to generate multiple potential solutions.
+  - Existing applications and tools were researched to identify common pain points and missing features.
+  - Insights were gathered from students and professionals through surveys and informal interviews to understand user needs.
+
+Convergent Thinking: Solution Selection
+  - Key decision criteria were defined, including usability, integration capabilities, accessibility, scalability, and impact on productivity.
+  - Different solutions were evaluated against these criteria using a scoring matrix.
+  - A feasibility analysis was conducted to assess technical and development constraints.
+
+Final Decision and Justification
+  - The selected solution is a centralized mobile application that consolidates essential academic and professional tools into a single platform.
+  - This choice was justified based on its ability to minimize app-switching, enhance time management, and improve workflow efficiency.
+
+  - The application is designed to provide features such as schedule management, task tracking, note-sharing, reminders, and collaboration tools, all 
+    integrated into a single system.
+
+  - By streamlining organizational tasks and reducing cognitive overload, the solution aims to enhance productivity, reduce stress, and improve academic 
+    and professional performance.
+
+This structured approach ensured that our final decision was data-driven, user-centered, and aligned with the real needs of students and professionals.
+
 (*Include justification and decision-making criteria used.*)  
 
 ---
