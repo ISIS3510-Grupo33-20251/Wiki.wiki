@@ -18,7 +18,18 @@ At the beginning of this page, we provide **two short descriptions**:
   University students and professionals struggle with managing their workload and schedule when the resources are scattered across multiple platforms. Students face academic disorganization, while professionals juggle large projects,  and both have to use various tools for scheduling their time, deadlines and documentation. The lack of integration leads to a lot of wasted time, stress and procrastination. Students specifically, struggle to balance academic life with their social one, leading to exhaustion and low productivity, which may be reflected in their grades. 
 
 - **Proposed Solution:**  
-  - *[Insert a concise description of the solution addressing the problem]*  
+  The proposed solution is a mobile application designed to enhance academic organization and optimize the learning process for students. Its key features include:
+
+🗓 Schedule & Tasks: A weekly planner with a task organizer for better time management.
+📝 Organized Notes: Structured and categorized notes by subject for easy access and review.
+📌 Task Reminders: Manual or recurring alerts to prevent missing important deadlines.
+📂 Shared Documents & Collaboration: Collaborative workspaces to share documents and coordinate with teams.
+🎯 Study Groups & Team Coordination: Schedule comparison to organize group study sessions.
+🔊 Noise Detection: Alerts when the surrounding environment is too noisy for studying.
+⏰ Time-Based Awareness: Pre-study notifications to help with better preparation.
+📅 Schedule Comparison: A tool to find the best study times based on availability.
+✅ Recommended Study Plan: A personalized study plan that prioritizes tasks efficiently.
+This application aims to improve academic productivity and foster structured planning to optimize learning.
 
 (*Failure to include this section results in a grade of 0.*)  
 
