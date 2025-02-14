@@ -59,7 +59,7 @@ We created a **PAS table** that illustrates multiple problems our users have, ho
 We developed a **Context Canvas** to analyze the environment surrounding the selected problem.  
 
 **Context Canvas:**  
-![Context Canvas](./Context_Canvas.png)  
+![Context canvas drawio](https://github.com/user-attachments/assets/fd7b0dd8-acaf-4130-a6d9-004a25cf25af)
 
 (*The content follows the structure specified in the course slides and book.*)  
 
