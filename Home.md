@@ -8,7 +8,7 @@ Welcome to the project wiki! Here you will find all the documentation for each M
 - [MS3 - Defining a solution](./MS3)
 - [MS4](./MS4)
 
-##Available Sprints
+## Available Sprints
 - [**SPRINT 1**](./Sprint1)
 
 
