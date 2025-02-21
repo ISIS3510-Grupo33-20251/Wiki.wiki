@@ -70,7 +70,8 @@ We created a **PAS diagram** that illustrates multiple alternatives for addressi
 We developed a **Context Canvas** that includes all required content from the **MS3-O1 template**.
 
 **Context Canvas:**  
-![Context Canvas](./Context_Canvas.png)
+![Context canvas drawio](https://github.com/user-attachments/assets/111a0cff-135c-40e1-9963-4a79ce0f2678)
+
 
 ---
 
