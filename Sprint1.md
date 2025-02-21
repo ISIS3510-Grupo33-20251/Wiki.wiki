@@ -98,7 +98,11 @@ We created **XY empathy maps** to understand user behavior in different scenario
 - **Groups of 3-4:** At least **3 empathy maps**.
 
 **Empathy Maps:**  
-![Empathy Maps](./Empathy_Maps.png)
+|Empathy Map 1 | [Empathy Maps](./Empathy_Map1)|
+|Empathy Map 2 | [Empathy Maps](./Empathy_Map2)|
+|Empathy Map 3 | [Empathy Maps](./Empathy_Map3)|
+|Empathy Map 4 | [Empathy Maps](./Empathy_Map4)|
+|Empathy Map 5 | [Empathy Maps](./Empathy_Map5)|
 
 ---
 
