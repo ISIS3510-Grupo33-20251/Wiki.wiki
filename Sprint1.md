@@ -45,7 +45,9 @@ The application will work with a freemium model. The premium features for users 
 The user would also have the option to buy more storage for their notes or for their teams workspaces because storage for free users will be limited. These expansions on storage would be paid monthly or yearly.
 Additionally, companies or schools can buy an organizational plan for all their members to integrate the app into their system with adittional features like defining admin roles and features for them inside a team or organization.
 ### Value Proposition: 
-[Describe the unique value offered by the solution]
+For students, professionals, and teams who struggle with uncoordinated schedules, missed deadlines and organizing teams and its resources, UniVerse offers an all-in-one productivity solution that integrates scheduling, task management, note-taking, and collaboration tools so you can focus on what really matters without wasting time switching between multiple disconnected apps.
+**Our advantage**: Users often rely on separate apps like Google Calendar (scheduling), Notion (notes), Trello (task management), and WhatsApp (team collaboration). UniVerse brings all these features together, saving time and boosting efficiency.
+The app offers a freemium model and a simple learning curve as it leverages well known productivity resources, which makes it a perfect option for anyone who is interested in boosting their productivity through the integration of all the necessary for coursework or team projects into single app.
 
 ---
 
