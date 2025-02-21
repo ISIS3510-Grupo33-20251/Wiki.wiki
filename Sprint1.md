@@ -11,7 +11,7 @@ The **Sprint 1** deliverable focuses on defining the problem, solution, and vari
 
 ## **Deliverable Breakdown**  
 
-### **1. Problem and Solution Description (5 Points)**
+### **1. Problem and Solution Description, revenue model and value proposition (5 Points)**
 We provide a comprehensive description of the selected problem, proposed solution, revenue model, and value proposition.
 
 ### Problem Description:  
