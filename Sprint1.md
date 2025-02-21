@@ -160,6 +160,13 @@ We developed **FS functional scenarios** using the book’s framework (User Acti
 
 ### **9. Quality Scenarios (5 Points)**
 We developed **QS quality scenarios** following the book’s framework (Scenario Name, Quality Attributes, App Status & Context, Changes in Context, and System Reaction).
+| #  | Scenario Name                           | Quality Attribute  | App Status & Context | Changes in Context | System Reaction |
+|----|-----------------------------------------|--------------------|----------------------|--------------------|-----------------|
+| 1  | Smooth Performance Under Load          | Performance       | The app is used by students during peak hours. | A sudden spike in concurrent users. | The system scales resources dynamically to handle the load. |
+| 2 |  Phone Running Low on Memory | Performance, Efficiency, Resilience | The user has a lot of apps opened and the RAM memory is in high usage, the app is working on the background of the phone | The phone starts closing apps in the background to free memory up | The app must save its state locally and optimize performance by reducing background activity, compressing cached data, and preventing crashes when it detects a lack of memory | 
+| 3 | Users Switching the app Language | Internationalization, Usability | A student switches the app's language from Spanish to English to practice this new language. | Some elements are still displayed in Spanish due to incomplete localization. | The app ensures all text elements are fully translated, including error messages, settings, and notifications. |
+| 4 |  Low Battery Mode Usage | Efficiency, Performance, Usability | A student is reviewing their schedule while looking for their next class  but their phone enters low-power mode (10% battery). | The phone limits background activity, reduces screen brightness, and slows down app processes. |  The app adapts and reduces non-essential animations, delaying non-urgent sync processes, preserving battery by only keeping core features functional | 
+| 5 | Sudden App Crash Recovery | Resilience, Data Integrity | A student is writing some notes when the app suddenly crashes |  The user enters the app again, worried that all he has written is lost |  The app has to autosave the process in real time, so that the user can resume where they left off without loosing data, even in a crash. |
 
 #### **Requirements:**
 - **Groups of 6:** At least **12 quality scenarios**.
