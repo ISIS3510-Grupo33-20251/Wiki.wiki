@@ -100,11 +100,11 @@ We created **XY empathy maps** to understand user behavior in different scenario
 **Empathy Maps:**  
 |Empathy Map | Link|
 |------|----------|
-|Empathy Map 1 | [Empathy Maps](./Empathy_Map1)|
-|Empathy Map 2 | [Empathy Maps](./Empathy_Map2)|
-|Empathy Map 3 | [Empathy Maps](./Empathy_Map3)|
-|Empathy Map 4 | [Empathy Maps](./Empathy_Map4)|
-|Empathy Map 5 | [Empathy Maps](./Empathy_Map5)|
+|Empathy Map 1 | [Empathy Map 1](./Empathy_Map1)|
+|Empathy Map 2 | [Empathy Map 2](./Empathy_Map2)|
+|Empathy Map 3 | [Empathy Map 3](./Empathy_Map3)|
+|Empathy Map 4 | [Empathy Map 4](./Empathy_Map4)|
+|Empathy Map 5 | [Empathy Map 5](./Empathy_Map5)|
 
 ---
 
