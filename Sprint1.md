@@ -14,9 +14,36 @@ The **Sprint 1** deliverable focuses on defining the problem, solution, and vari
 ### **1. Problem and Solution Description (5 Points)**
 We provide a comprehensive description of the selected problem, proposed solution, revenue model, and value proposition.
 
-- **Problem Description:** [Insert detailed problem description]
-- **Proposed Solution:** [Insert detailed solution description]
-- **Revenue Model:** [Explain how the solution generates revenue]
+- **Problem Description:**  
+  University students and professionals struggle with managing their workload and schedule when the resources are scattered across multiple platforms. Students face academic disorganization, while professionals juggle large projects,  and both have to use various tools for scheduling their time, deadlines and documentation. The lack of integration leads to a lot of wasted time, stress and procrastination. Students specifically, struggle to balance academic life with their social one, leading to exhaustion and low productivity, which may be reflected in their grades. 
+
+- **Proposed Solution:**  
+  The proposed solution is a mobile application designed to enhance academic organization and optimize the learning process for students. Its key features include:
+
+🗓 Schedule & Tasks: A weekly planner with a task organizer for better time management.
+
+📝 Organized Notes: Structured and categorized notes by subject for easy access and review.
+
+📌 Task Reminders: Manual or recurring alerts to prevent missing important deadlines.
+
+📂 Shared Documents & Collaboration: Collaborative workspaces to share documents in a shared space and coordinate with teams.
+
+🎯 Study Groups & Team Management: Kanban board for projects and tasks management.
+
+⏰ Time-Based Awareness: Pre-study notifications to help with better preparation.
+
+📅 Schedule Comparison: A tool to find the best study or meeting time based on availability.
+
+✅ Academic and productivity tools: use and create flashcard decks and grades calculator feature to improve academic productivity.
+
+This application aims to improve academic productivity and foster structured planning to optimize learning.
+- **Revenue Model:**
+The application will work with a freemium model. The premium features for users who pay the subscription will be:
+- Increased storage for notes and shared document spaces.
+- Unlimited tasks and lifetime (the workspaces generated through the free version would have a fixed limited lifetime and number of tasks that can be created).
+- Creating and sharing new flashcard decks (free version users could only use public shared decks) with the possibility of adding features for other study methods.
+The user would also have the option to buy more storage for their notes or for their teams workspaces because storage for free users will be limited. These expansions on storage would be paid monthly or yearly.
+Additionally, companies or schools can buy an organizational plan for all their members to integrate the app into their system with adittional features like defining admin roles and features for them inside a team or organization.
 - **Value Proposition:** [Describe the unique value offered by the solution]
 
 ---
