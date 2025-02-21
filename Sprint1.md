@@ -85,6 +85,8 @@ We identified **XZ personas** for the selected problem, following the course tem
 |-------------|-------------------------|
 | Persona 1   | [Persona 1](./Persona1) |
 | Persona 2   | [Persona 2](./Persona2) |
+| Persona 3   | [Persona 3](./Persona3) |
+
 
 ---
 
