@@ -267,9 +267,6 @@ We developed **QS quality scenarios** following the book’s framework (Scenario
 - **Groups of 4:** At least **8 quality scenarios**.
 - **Groups of 3:** At least **6 quality scenarios**.
 
-**Quality Scenarios:**  
-![Quality Scenarios](./Quality_Scenarios.png)
-
 ---
 
 ### **10. Design Justification (30 Points - Viva Voce)**
