@@ -146,7 +146,7 @@ We created a **VD Map** that visualizes all **14 business questions** and their 
 - The **VD Map links** each business question to relevant data points.
 
 **VD Map:**  
-![VD Map](./VD_Map.png)
+[VD Map](./VD_Map)
 
 ---
 
