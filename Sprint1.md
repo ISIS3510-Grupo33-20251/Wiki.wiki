@@ -120,7 +120,7 @@ We formulated **14 business questions**, categorized as follows:
 
 | Type | Question | Justification |
 |------|----------|---------------|
-| Type 1 | Which is the code feature where the app crashes frequently?| |
+| Type 1 | Which is the code feature where the app crashes frequently?| Identifies technical issues by analyzing app telemetry |
 | Type 1 | How long does it take to retrieve a user's schedule from when the user requests for a friend's profile until it's showed | |
 | Type 2 | How many clicks does it take for a user to add a meeting to their schedule? | |
 | Type 2 | What percentage of the users drop off before fully setting up their profile? | |
