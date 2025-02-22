@@ -150,20 +150,20 @@ We developed **FS functional scenarios** using the book’s framework (User Acti
 Scenario 1: Creating a New Weekly Schedule
 
 User Action:
-Alice, a graduate student, opens the app’s “Schedule & Tasks” feature and inputs her weekly class schedule (lectures, labs, study sessions) along with assignment deadlines.
+Cata, a graduate student, opens the app’s “Schedule & Tasks” feature and inputs her weekly class schedule (lectures, labs, study sessions) along with assignment deadlines.
 System Response:
 The app confirms the creation of the schedule, displays a dynamic weekly planner view, and automatically sets reminders for each class and deadline.
 Execution Context:
-Alice is on campus using mobile data; the app runs in real time, updating her internal state and syncing with her calendar.
+Cata is on campus using mobile data; the app runs in real time, updating her internal state and syncing with her calendar.
 
 Scenario 2: Organizing Lecture Notes
 
 User Action:
-Bob, an undergraduate student, uses the app during a lecture to take notes and tags them by subject for future reference.
+Nicolas , an undergraduate student, uses the app during a lecture to take notes and tags them by subject for future reference.
 System Response:
 The system saves his notes in the appropriate subject folder, offers editing options, and enables sharing if needed.
 Execution Context:
-Bob is in a lecture hall with stable Wi-Fi; the app efficiently stores data on the device while also preparing to sync with the cloud when possible.
+Nicolas is in a lecture hall with stable Wi-Fi; the app efficiently stores data on the device while also preparing to sync with the cloud when possible.
 
 Scenario 3: Setting Task Reminders
 
@@ -195,29 +195,29 @@ Emily is working in a library with a stable connection; tasks are managed locall
 Scenario 6: Receiving Pre-Study Notifications
 
 User Action:
-Frank, an undergraduate student who often procrastinates, waits for a reminder. As his scheduled study session approaches, the app triggers a notification prompting him to start preparing.
+Harold, an undergraduate student who often procrastinates, waits for a reminder. As his scheduled study session approaches, the app triggers a notification prompting him to start preparing.
 System Response:
 The app sends a push notification that includes details of the upcoming study session and any relevant preparatory tasks.
 Execution Context:
-Frank is commuting to campus, relying on mobile data; the app’s push service ensures timely delivery of notifications regardless of connectivity variations.
+Haroldis commuting to campus, relying on mobile data; the app’s push service ensures timely delivery of notifications regardless of connectivity variations.
 
 Scenario 7: Comparing Schedules for Study Sessions
 
 User Action:
-Grace, a graduate student coordinating with a study partner, uses the schedule comparison tool to find overlapping free periods.
+Sandra, a graduate student coordinating with a study partner, uses the schedule comparison tool to find overlapping free periods.
 System Response:
 The app securely retrieves both schedules, processes the data, and suggests optimal time slots for joint study sessions.
 Execution Context:
-Grace is on campus connected to Wi-Fi; the system synchronizes data in real time while maintaining secure access to her friend’s scheduling information.
+Sandrais on campus connected to Wi-Fi; the system synchronizes data in real time while maintaining secure access to her friend’s scheduling information.
 
 Scenario 8: Calculating Academic Grades
 
 User Action:
-Henry, an undergraduate student, inputs his recent exam scores and assignment grades into the app’s built-in grade calculator to monitor his academic performance.
+Sebastian, an undergraduate student, inputs his recent exam scores and assignment grades into the app’s built-in grade calculator to monitor his academic performance.
 System Response:
 The app computes his overall average, displays detailed feedback on his performance trends, and suggests areas for improvement.
 Execution Context:
-Henry is in his dorm using mobile data; calculations and feedback are provided in real time with data stored securely on his device.
+Sebastian is in his dorm using mobile data; calculations and feedback are provided in real time with data stored securely on his device.
 
 Scenario 9: Browsing and Customizing Flashcard Decks
 
@@ -231,11 +231,11 @@ Isabella is in a quiet café with a stable mobile connection; the app preserves 
 Scenario 10: Handling File Uploads Amid Connectivity Fluctuations
 
 User Action:
-Jack, an undergraduate student moving across campus, attempts to upload lecture notes and documents during a period of variable connectivity.
+Juan, an undergraduate student moving across campus, attempts to upload lecture notes and documents during a period of variable connectivity.
 System Response:
 The app detects the fluctuating network conditions, caches the upload requests locally, and resumes file transfer automatically once a stable connection is reestablished.
 Execution Context:
-Jack is walking between classes with intermittent signal; the app actively monitors network status to ensure data integrity and completion of the upload process.
+Juan is walking between classes with intermittent signal; the app actively monitors network status to ensure data integrity and completion of the upload process.
 
 ---
 
