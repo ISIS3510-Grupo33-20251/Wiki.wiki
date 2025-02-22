@@ -118,22 +118,18 @@ We created **XY empathy maps** to understand user behavior in different scenario
 ### **6. Business Questions (10 Points)**
 We formulated **14 business questions**, categorized as follows:
 
-| Type | Question |
-|------|----------|
-| Type 1 | [Question 1] |
-| Type 1 | [Question 2] |
-| Type 2 | [Question 3] |
-| Type 2 | [Question 4] |
-| Type 2 | [Question 5] |
-| Type 2 | [Question 6] |
-| Type 3 | [Question 7] |
-| Type 3 | [Question 8] |
-| Type 3 | [Question 9] |
-| Type 3 | [Question 10] |
-| Type 4 | [Question 11] |
-| Type 4 | [Question 12] |
-| Type 5 | [Question 13] |
-| Type 5 | [Question 14] |
+| Type | Question | Justification |
+|------|----------|---------------|
+| Type 1 | Which is the code feature where the app crashes frequently?| |
+| Type 2 | How many clicks does it take for a user to add a meeting to their schedule? | |
+| Type 2 | What percentage of the users drop off before fully setting up their profile? | |
+| Type 2 | How often do users update their schedules (daily, weekly, monthly)? | |
+| Type 2 | What percentage of reminders are interacted with and what percentage are dismissed without action? | |
+| Type 3 | Which functionalities are being used the least in the app? | |
+| Type 3 | Do students prefer to get recommendations on their friends or finding them with their username? | |
+| Type 3 | Are students using manual scheduling, or do they prefer automated suggestions? | |
+| Type 4 | What is the most common time for students to schedule study sessions? | |
+| Type 5 (types 2 and 3) | What functionality does the user spend the most time in the app? | |
 
 (*Failure to meet the minimum per type will result in a lower grade.*)
 
