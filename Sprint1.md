@@ -52,7 +52,7 @@ The app offers a freemium model and a simple learning curve as it leverages well
 
 ---
 
-### **2. Problems-Alternative-Solutions (PAS) Diagram (5 Points)**
+### **2. Problems-Alternative-Solutions (PAS) (5 Points)**
 We created a **PAS table** that illustrates multiple problems our users have, how they can address them right now and our solution.  
 
 | Problem | Alternative | Solution |
@@ -69,9 +69,6 @@ We created a **PAS table** that illustrates multiple problems our users have, ho
 | "I want to know who completed an specific task in my project so I can ask them for help on the task I'm doing at the moment" | "I ask all of them individually. Sometimes they respond quickly but sometimes they take time." | A backlog or kanban board feature with all the details of open and closed tasks, including who it was assigned to, when it was started and when it was closed. |
 
 (*PAS must follow the course guidelines and be properly structured.*)
-
-**PAS Diagram:**  
-![PAS Diagram](./PAS_Diagram.png)
 
 ---
 
