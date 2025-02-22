@@ -121,7 +121,7 @@ We formulated **14 business questions**, categorized as follows:
 | Type | Question | Justification |
 |------|----------|---------------|
 | Type 1 | Which is the code feature where the app crashes frequently?| |
-| Type 1 | | |
+| Type 1 | How long does it take to retrieve a user's schedule from when the user requests for a friend's profile until it's showed | |
 | Type 2 | How many clicks does it take for a user to add a meeting to their schedule? | |
 | Type 2 | What percentage of the users drop off before fully setting up their profile? | |
 | Type 2 | How often do users update their schedules (daily, weekly, monthly)? | |
@@ -129,11 +129,11 @@ We formulated **14 business questions**, categorized as follows:
 | Type 3 | Which functionalities are being used the least in the app? | |
 | Type 3 | Do students prefer to get recommendations on their friends or finding them with their username? | |
 | Type 3 | Are students using manual scheduling, or do they prefer automated suggestions? | |
-| Type 3 | | |
+| Type 3 | What percentage of premium users are creating new flashcard decks? | |
 | Type 4 | What is the most common time for students to schedule study sessions? | |
-| Type 4 | | |
+| Type 4 | What percentage of the users are paying a premium subscription? | |
 | Type 5 (types 2 and 3) | What functionality does the user spend the most time in the app? | |
-| Type 5 | | |
+| Type 5 (types 2 and 4) | What are the most popular flashcard decks among users? | |
 
 (*Failure to meet the minimum per type will result in a lower grade.*)
 
