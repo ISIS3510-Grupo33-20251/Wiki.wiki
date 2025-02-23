@@ -286,7 +286,7 @@ In the **Viva Voce**, we justify our design decisions based on:
 ### **11. Ethics component (46 Points)**
 
 The video commenting on the ethical implications for this sprint can be found here:
-[Ethics video](./VD_Map)
+[Ethics video](https://github.com/ISIS3510-Grupo33-20251/Wiki/blob/main/sprint1_ethics.mp4)
 
 ---
 
