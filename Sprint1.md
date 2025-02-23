@@ -127,15 +127,15 @@ We formulated **14 business questions**, categorized as follows:
 | Type 2 | How many clicks does it take for a user to add a meeting to their schedule? | Directly impacts UX by measuring usability of core features and reducing friction. Shortcuts can be created based on the data to make easier to use the feature and improve UX |
 | Type 2 | What percentage of the users drop off before fully setting up their profile? | Helps improve onboarding by reducing barriers that prevent users from completing their setup. Based on the data the registration process can be shortened or changed to be more clear |
 | Type 2 | How often do users update their schedules (daily, weekly, monthly)? | Collecting information about this frequency can improve UX as it can be used to send remainders or pop-ups to remind users of updating their schedules or to check their friends' |
-| Type 2 | What percentage of reminders are interacted with and what percentage are dismissed without action? |  |
-| Type 3 | Which functionalities are being used the least in the app? | |
-| Type 3 | Do students prefer to get recommendations on their friends or finding them with their username? | |
-| Type 3 | Are students using manual scheduling, or do they prefer automated suggestions? | |
-| Type 3 | What percentage of premium users are creating new flashcard decks? | |
-| Type 4 | What is the most common time for students to schedule study sessions? | |
-| Type 4 | What percentage of the users are paying a premium subscription? | |
-| Type 5 (types 2 and 3) | What functionality does the user spend the most time in the app? | |
-| Type 5 (types 2 and 4) | What are the most popular flashcard decks among users? | |
+| Type 2 | What percentage of reminders are interacted with and what percentage are dismissed without action? | Can inform improvements to reminders (e.g., timing, customization) that users will directly experience. For example, if a considerable percentage of reminders are not being interacted with, the amount of them can be overwhelming, thus the frequency can be lowered |
+| Type 3 | Which functionalities are being used the least in the app? | This information is directly related to the functionalities that mean the least value for the user and then can be changed or removed |
+| Type 3 | Do students prefer to get recommendations on their friends or finding them with their username? | Informs if it's worth working on the friends recommendation feature or if it's not adding value and can be removed instead |
+| Type 3 | Are students using manual scheduling, or do they prefer automated suggestions? | Just like with the friends recommendations, it informs if the automated suggestion are a feature it's worth keep working on or if it's better to just remove it instead and focus on other features |
+| Type 3 | What percentage of premium users are creating new flashcard decks? | Gives information about if the feature of creating new flashcard decks is adding enough value to premium users and it's worth working on and making more flexible or if it's better not to put effort into it and just create more built-in decks instead |
+| Type 4 | What is the most common time for students to schedule study sessions? | Provides behavioral insights that could be used for smart scheduling recommendations. Also the information may be of interest to third parties, such as educators or study resource providers. |
+| Type 4 | What percentage of the users are paying a premium subscription? | Tracks revenue to assess the app’s financial performance and growth. Also tracks if users find the premium version worth enough to buy the subscription or more value should be added or if the model should be changed |
+| Type 5 (types 2 and 3) | What functionality does the user spend the most time in the app? | (Type 2) Helps refine the most-used features for a better experience and could be used to make those popular features more usable and easier to access from the main page. (Type 3) Identifies key features that should be prioritized and worked on before others with less retention. |
+| Type 5 (types 2 and 4) | What are the most popular flashcard decks among users? | (Type 2) Can lead to UX improvements like highlighting popular decks or focusing on improving decks for the most popular topics among users. (Type 4) Information about the most used decks can be of interest for third parties like educators or educational apps that create material for these topics (universities, schools, Khan academy, etc.) |
 
 (*Failure to meet the minimum per type will result in a lower grade.*)
 
