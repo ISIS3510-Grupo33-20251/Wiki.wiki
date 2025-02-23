@@ -76,7 +76,9 @@ We created a **PAS table** that illustrates multiple problems our users have, ho
 We developed a **Context Canvas** that includes all required content from the **MS3-O1 template**.
 
 **Context Canvas:**  
-![Context canvas drawio](https://github.com/user-attachments/assets/111a0cff-135c-40e1-9963-4a79ce0f2678)
+![Context Canvas](https://github.com/user-attachments/assets/16a70be7-f08a-4db5-9842-7671e51a9342)
+
+[Context Canvas files](https://github.com/ISIS3510-Grupo33-20251/Wiki/blob/0c6436cc04d0c83c189d6f8fbc81f8cc06c09b4a/Context%20Canvas.drawio)
 
 
 ---
