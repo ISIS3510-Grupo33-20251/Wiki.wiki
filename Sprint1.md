@@ -125,9 +125,9 @@ We formulated **14 business questions**, categorized as follows:
 | Type 1 | Which is the code feature where the app crashes frequently?| Identifies technical issues by analyzing app telemetry |
 | Type 1 | How long does it take to retrieve a user's schedule from when the user requests for a friend's profile until it's showed | Measures system performance and response time between the server and the host, helping improve speed and reduce delays. |
 | Type 2 | How many clicks does it take for a user to add a meeting to their schedule? | Directly impacts UX by measuring usability of core features and reducing friction. Shortcuts can be created based on the data to make easier to use the feature and improve UX |
-| Type 2 | What percentage of the users drop off before fully setting up their profile? | |
-| Type 2 | How often do users update their schedules (daily, weekly, monthly)? | |
-| Type 2 | What percentage of reminders are interacted with and what percentage are dismissed without action? | |
+| Type 2 | What percentage of the users drop off before fully setting up their profile? | Helps improve onboarding by reducing barriers that prevent users from completing their setup. Based on the data the registration process can be shortened or changed to be more clear |
+| Type 2 | How often do users update their schedules (daily, weekly, monthly)? | Collecting information about this frequency can improve UX as it can be used to send remainders or pop-ups to remind users of updating their schedules or to check their friends' |
+| Type 2 | What percentage of reminders are interacted with and what percentage are dismissed without action? |  |
 | Type 3 | Which functionalities are being used the least in the app? | |
 | Type 3 | Do students prefer to get recommendations on their friends or finding them with their username? | |
 | Type 3 | Are students using manual scheduling, or do they prefer automated suggestions? | |
