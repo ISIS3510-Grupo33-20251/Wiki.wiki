@@ -21,12 +21,12 @@ At this stage, we have identified the **basic value proposition** of our solutio
 
 At this stage, we have identified the **basic value proposition** of our solution. Now, we expand it by considering:
 
-### How do the smart features help generate value?
+#### How do the smart features help generate value?
 The smart features enhance user experience by providing real-time location-based information about friends nearby. This allows users to seamlessly connect with their social circle without the need for constant communication. By leveraging **location tracking**, users can receive contextual recommendations, such as:
 - Suggested meeting points.
 - Alerts when friends are within a certain proximity.
 
-### How do the CAS (Context-Aware System) features help generate value?
+#### How do the CAS (Context-Aware System) features help generate value?
 The **Context-Aware System (CAS)** functionality enhances engagement by dynamically updating the "Friends Nearby" page based on real-time user location data. This ensures that users always have relevant and up-to-date information on who is close to them, reducing the effort required to coordinate meetups.
 
 Additionally, privacy settings will allow users to:
