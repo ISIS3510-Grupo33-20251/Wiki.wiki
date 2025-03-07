@@ -17,7 +17,7 @@ At this stage, we have identified the **basic value proposition** of our solutio
 - **How do the smart features help generate value?**
 - **How do the CAS (Context-Aware System) features help generate value?**
 
-## Value Proposition Enhancement (5 Points)
+### Value Proposition Enhancement (5 Points)
 
 At this stage, we have identified the **basic value proposition** of our solution. Now, we expand it by considering:
 
