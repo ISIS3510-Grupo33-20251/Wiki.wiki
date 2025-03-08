@@ -103,14 +103,8 @@ This UI/UX approach ensures a seamless experience, prioritizing usability, secur
 #### **Mockups (2 * X Views)**
 Each team member contributed to designing **2 mockups**, resulting in **2 * X views** (where X = number of team members).  
 
-| Team Member | Mockup Links |
-|-------------|-------------|
-| Member 1    | [Mockup 1](./Mockup1) |
-| Member 2    | [Mockup 2](./Mockup2) |
 
-**Mockups Showcase:**  
-![Mockup Example](./Mockup_Example.png)
-
+[Mockups](https://www.figma.com/design/U031vVnxoKN1LqnsikeKWP/App-Moviles?node-id=0-1&t=lbNZh4A0CnxpCzeM-1)
 ---
 
 ## **Final Notes**
