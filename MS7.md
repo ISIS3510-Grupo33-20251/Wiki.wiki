@@ -88,6 +88,8 @@ The prototype consists of the following key screens:
 - **Schedule View** – Displays a timetable with class names and color-coded subjects.
 - **Reminders & Notifications** – Users receive alerts for upcoming tasks.
 - **Friends Page** – Displays nearby friends based on the context-aware system.
+- **Main page** - Displays logo and basics functions of the app.
+- ** Flash cards ** - Displays the recommended or saved flash cards for the student
 
 ### Navigational Patterns
 The app follows **intuitive navigation patterns** to enhance usability:
