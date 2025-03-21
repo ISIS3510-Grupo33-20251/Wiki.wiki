@@ -50,11 +50,54 @@ We provide a **complete architectural design**, including necessary **diagrams, 
 The app follows a combination of Clean Architecture and MVVM (Model-View-ViewModel) patterns. The project is organized into three distinct layers: Presentation, Domain, and Data. The Presentation layer follows MVVM principles with Compose UI screens (View) and ViewModels that manage UI state and handle user interactions while staying independent from business logic. The Domain layer represents the core business logic with use cases, domain models, and repository interfaces, remaining independent of any external frameworks. The Data layer handles implementation details, including repository implementations, DTOs, connection with the Fast API backend through HTTP requests and integration with external services like Google Maps API for the location tracking feature and Gemini for the flashcards feature.
 This architecture brings several benefits to the application. Clean Architecture establishes clear separation of concerns and a unidirectional dependency flow, making the app more maintainable. Also, MVVM in the presentation layer provides a clear pattern for UI state management and testability. Together, these patterns create a structure where UI concerns are separated from business logic, and business logic is separated from implementation details. This architecture promotes testability by allowing each component to be tested in isolation and facilitates modifying both the UI without caring about the logic and its implementation and switching databases, or updating external APIs—as changes in one layer without affecting the entire application.
 
-| Component | Description |
-|-----------|-------------|
-| Architecture Diagram | [Insert Image] |
-| Design Patterns | [List patterns used] |
-| Tactics | [List relevant tactics] |
+### Design Patterns
+#### Repository Pattern
+![image](https://github.com/user-attachments/assets/6169af55-556d-4562-89e1-45809344a998)
+
+The repository pattern can be seen in the repository classes in the domain layer and their implementations in the data layer. This allows the rest of the app to interact with the data sources through the repositories without exposing the implementation details, which separates concerns and facilitates testing and maintainability.
+
+#### Observer pattern
+An example of how the pattern can be seen are the Kotlin Flow and StateFlow in ViewModels for the Kotlin app like AuthViewModel and FriendsViewModel, where UI states are exposed as observable streams. For example, _authState is a private MutableStateFlow that the ViewModel updates, while components observe the public immutable authState to react to changes. This pattern separates the data producers (ViewModels) from consumers (UI components), allowing for a reactive UI that automatically updates when data changes.
+
+#### Command Pattern
+![image](https://github.com/user-attachments/assets/9e4c8d82-5eb7-4975-ad45-2ea2a092d852)
+
+All the use cases in the app work as command patterns, the use cases encapsulate the requests that are sent to the backend. This separates the classes that invoke operations from the ones that execute them and make code more flexible and easier to extend.
+
+#### Adapter Pattern
+![image](https://github.com/user-attachments/assets/c15cb2a3-58cf-4cd6-9f56-76230f5d27bc)
+
+Adapter in the app facilitates the conversion between data transfer objects (DTOs) like UserDto and domain models like User, allowing each layer to work with data in its most appropriate format. This pattern can be seen in how repository implementations transform network responses into domain entities before passing them to the domain layer. This adaptation provides significant advantages: it maintains clean separation between layers, shields the domain layer from changes in API response structures, and enables independent evolution of both the domain model and external data formats.
+
+#### State pattern
+States in the app are implemented in ViewModels with sealed classes like AuthState, LoginState and RegisterState. This makes the code simpler and makes it easier to access to different functionalities based on the state of the app and organize the code related to the different states in different folders.
+
+#### Singleton
+![image](https://github.com/user-attachments/assets/529b4661-2500-4b64-b172-0b90cfc25dcc)
+
+The Singleton design pattern is used through the annotation in the repository implementations to ensure that one single instance of them is created for the whole app, that single instance is accessed by the use cases when needed instead of creating a new one. This makes it necessary to initialize the class only once, the first time is used.
+
+### Tactics
+#### Performance
+*Caching*: the app uses SharedPreferences for local caching of user authentication state and other data, reducing network calls and improving responsiveness.  
+*Asynchronous Processing*: Coroutines and Flow are used throughout the application to perform network operations asynchronously, keeping the UI thread responsive
+
+#### Modifiability
+*Anticipation Changes*: The repository pattern and dependency interfaces allow for easy substitution of implementations without affecting other components.
+*Generalization*: Abstract interfaces in the domain layer allow for multiple implementations in the data layer.
+
+#### Availability
+*Exception Handling*: Try-catch blocks are used in repository implementations to catch exceptions and transform them into domain-appropriate responses.
+
+#### Security
+*Authentication*: The app implements token-based authentication through the AuthRepository and checks for the token to make calls.
+
+#### Testability
+*Component Isolation*: Each layer can be tested independently due to the clean architecture approach.
+
+#### Usability
+*User Initiative*: The UI is designed to be intuitive and to respond to user actions through event handlers in Compose UI.
+*System Initiative*: The app proactively requests location permissions and updates when needed.
 
 📌 *Each diagram must include a clear rationale. A diagram without justification will not be considered valid.*
 
