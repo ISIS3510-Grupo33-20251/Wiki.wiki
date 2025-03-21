@@ -51,7 +51,8 @@ We designed an **analytics stack/pipeline** that supports the implementation of 
 
 **Analytics Pipeline Diagram:**  
 
-![Analytics pipeline](https://github.com/user-attachments/assets/f477bf3c-11b6-45ec-8309-51f95e8ef7f9)
+![Analytics pipeline (1)](https://github.com/user-attachments/assets/371f4a1a-7881-44ba-943d-bc0b16e015e1)
+
 
 Link: https://lucid.app/lucidchart/ad8e70c5-eda7-4375-b137-3f864972eba5/edit?viewport_loc=-399%2C-320%2C4047%2C1910%2Cqvq3TUr-5Ipm&invitationId=inv_362fed56-5389-4457-be36-b972214d5697
 
