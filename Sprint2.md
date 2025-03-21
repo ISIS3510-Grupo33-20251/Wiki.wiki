@@ -109,9 +109,9 @@ We list all **implemented features** in this sprint.
 
 | Feature | Description |
 |---------|-------------|
-| Feature 1 | [Brief explanation] |
-| Feature 2 | [Brief explanation] |
-| Feature 3 | [Brief explanation] |
+| Authentication | This feature allows the app to verify the identity of a user. |
+| Flashcards | This is a feature that allows the user to create flashcards from some class notes using AI. This is the implemented smart feature|
+| Friends Nearby | When finding the users friends, the app checks the location of the phone through the GPS sensor and finds the distance to their friends. Then this information is used to order the friends from closest to furthest. This feature is context aware, uses a sensor and answers a type 2 question. |
 
 📌 *Mandatory for Viva Voce presentation.*
 
