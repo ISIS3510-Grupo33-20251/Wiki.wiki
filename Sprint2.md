@@ -14,20 +14,25 @@ The **Sprint 2** deliverable focuses on implementing key functionalities, busine
 ### **1. Business Questions (BQ) [0 Points]**
 We list all **business questions** (BQ) that will be implemented in this sprint, specifying their **type** and providing a rationale if necessary.
 
-1. Which is the code feature where the app crashes frequently?
+### 1. Which is the code feature where the app crashes frequently?
+**Type: 1 (System Performance and Debugging)**  
+This question helps identify which feature in the app is most prone to crashes, allowing developers to prioritize bug fixes and improve stability. In an academic planning app, ensuring that critical features like task management, note-taking, or flashcards run smoothly is essential to keep users engaged and prevent frustration.
 
-📌 Type: 4 (Optimization and Problem Solving)
+### 2. How often do users update their schedules (daily, weekly, monthly)?
+**Type: 3 (Feature Optimization and Product Improvement)**  
+This question helps determine whether the scheduling feature is effective or needs improvement. If users rarely update their schedules, it may indicate usability issues, lack of relevance, or missing integrations with their workflow. If updates are infrequent, the app may need better UX design, AI-based scheduling suggestions, or external calendar integration to increase engagement. Treating this as Type 3 allows the team to refine the feature and ensure it provides real value to students.
 
-This question focuses on identifying which feature causes the most crashes, helping developers fix critical bugs before they affect the user experience. In an academic app, crashes in tasks, notes, or flashcards can frustrate users and make them look for alternatives.
+### 3. Which functionalities are being used the least in the app?
+**Type: 3 (Feature Optimization and Product Improvement)**  
+Low engagement with certain features may signal usability issues or lack of relevance. Identifying the least-used functionalities allows the team to redesign, improve, or remove them to optimize the app. For example, if students rarely use the friend location feature, it may require a clearer purpose, better integration, or even elimination to streamline the experience.
 
-2. How often do users update their schedules (daily, weekly, monthly)?
+### 4. What is the most common time for students to study with the flashcard functionality?
+**Type: 4 (Usage Patterns and Behavioral Insights)**  
+Knowing when students typically use flashcards helps tailor engagement strategies. If most students study at night, the app can optimize notifications, suggest study sessions, or adjust performance settings during peak hours. This insight allows for personalized experiences that align with real user habits.
 
-📌 Type: 3 (Feature Improvement and Product Optimization)
-
-This question helps determine whether the scheduling feature is useful and engaging or if it needs improvement. If users rarely update their schedules, it may indicate low usability, lack of relevance, or missing integrations with their workflow.
-
-If updates are infrequent, the app may need better UX design, AI-based scheduling suggestions, or external calendar integration to increase engagement. Treating this as Type 3 allows the team to refine the feature and ensure it provides real value to students.
-
+### 5. What functionality does the user spend the most time in the app?
+**Type: 5 (Combination of User Behavior and Feature Optimization – Types 2 & 3)**  
+Determining where users spend the most time helps prioritize enhancements and marketing efforts. If the majority of engagement happens within task management, the app can expand features such as AI-powered scheduling, progress tracking, or calendar integration. This question combines user behavior analysis (Type 2) with feature improvement strategies (Type 3) to drive meaningful upgrades and retention.
 
 
 📌 *If changes were made based on feedback, include a comment explaining them.*  
