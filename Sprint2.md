@@ -15,11 +15,13 @@ The **Sprint 2** deliverable focuses on implementing key functionalities, busine
 We list all **business questions** (BQ) that will be implemented in this sprint, specifying their **type** and providing a rationale if necessary.
 
 1. Which is the code feature where the app crashes frequently?
+
 📌 Type: 4 (Optimization and Problem Solving)
 
 This question focuses on identifying which feature causes the most crashes, helping developers fix critical bugs before they affect the user experience. In an academic app, crashes in tasks, notes, or flashcards can frustrate users and make them look for alternatives.
 
 2. How often do users update their schedules (daily, weekly, monthly)?
+
 📌 Type: 3 (Feature Improvement and Product Optimization)
 
 This question helps determine whether the scheduling feature is useful and engaging or if it needs improvement. If users rarely update their schedules, it may indicate low usability, lack of relevance, or missing integrations with their workflow.
