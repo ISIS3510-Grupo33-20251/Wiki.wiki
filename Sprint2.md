@@ -14,17 +14,19 @@ The **Sprint 2** deliverable focuses on implementing key functionalities, busine
 ### **1. Business Questions (BQ) [0 Points]**
 We list all **business questions** (BQ) that will be implemented in this sprint, specifying their **type** and providing a rationale if necessary.
 
-- **Type 1 Questions:**  
-  - [BQ1]  
-  - [BQ2]  
-- **Type 2 Questions:**  
-  - [BQ3]  
-  - [BQ4]  
-- **Type 3 Questions:**  
-  - [BQ5]  
-  - [BQ6]  
-- **Type 4/5 Questions:**  
-  - [BQ7]  
+1. Which is the code feature where the app crashes frequently?
+📌 Type: 4 (Optimization and Problem Solving)
+
+This question focuses on identifying which feature causes the most crashes, helping developers fix critical bugs before they affect the user experience. In an academic app, crashes in tasks, notes, or flashcards can frustrate users and make them look for alternatives.
+
+2. How often do users update their schedules (daily, weekly, monthly)?
+📌 Type: 3 (Feature Improvement and Product Optimization)
+
+This question helps determine whether the scheduling feature is useful and engaging or if it needs improvement. If users rarely update their schedules, it may indicate low usability, lack of relevance, or missing integrations with their workflow.
+
+If updates are infrequent, the app may need better UX design, AI-based scheduling suggestions, or external calendar integration to increase engagement. Treating this as Type 3 allows the team to refine the feature and ensure it provides real value to students.
+
+
 
 📌 *If changes were made based on feedback, include a comment explaining them.*  
 📌 *Mandatory for Viva Voce presentation.*
