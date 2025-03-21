@@ -44,6 +44,11 @@ We designed an **analytics stack/pipeline** that supports the implementation of 
 ### **3. Architectural Design (AD) [15 Points]**
 We provide a **complete architectural design**, including necessary **diagrams, design patterns, and tactics**.
 
+#### Architecture Diagram
+![universe_architecture drawio (1)](https://github.com/user-attachments/assets/5de6ae7d-91eb-42d4-aeb3-52a80f9d2b6a)
+
+The app follows a combination of Clean Architecture and MVVM (Model-View-ViewModel) patterns. The project is organized into three distinct layers: Presentation, Domain, and Data. The Presentation layer follows MVVM principles with Compose UI screens (View) and ViewModels that manage UI state and handle user interactions while staying independent from business logic. The Domain layer represents the core business logic with use cases, domain models, and repository interfaces, remaining independent of any external frameworks. The Data layer handles implementation details, including repository implementations, DTOs, connection with the Fast API backend through HTTP requests and integration with external services like Google Maps API for the location tracking feature and gemini for the flashcards feature.
+
 | Component | Description |
 |-----------|-------------|
 | Architecture Diagram | [Insert Image] |
