@@ -97,11 +97,17 @@ States in the app are implemented in ViewModels with sealed classes like AuthSta
 ![image](https://github.com/user-attachments/assets/529b4661-2500-4b64-b172-0b90cfc25dcc)
 
 The Singleton design pattern is used through the annotation in the repository implementations to ensure that one single instance of them is created for the whole app, that single instance is accessed by the use cases when needed instead of creating a new one. This makes it necessary to initialize the class only once, the first time is used.
+
 #### Factory Patter
 
 <img width="531" alt="Screenshot 2025-03-21 at 17 20 04" src="https://github.com/user-attachments/assets/f07408e0-3dc8-4bb0-afcb-2094aa85407f" />
 
 The Factory Pattern is used to create objects in a clean and reusable way, hiding the internal construction logic. In your the flutter app, Friend.fromJson is a factory method that transforms raw JSON data into a properly initialized Friend object, allowing for the object creation to be consistent across the app and improves maintainability.
+
+#### Strategy Pattern 
+The Strategy Pattern helps to decouple logic from specific implementations by delegating tasks to different strategy classes.
+This promotes flexibility and scalability, making it easy to add new behaviors without modifying existing code. This is implemented in the use of a generative model that is injected as part of the configuration and encapsulates the specific algorithm, in this case how the content of the flashcards is generated. The rest of the code simply consumes the response, unaware of which specific model is behind the scenes, so it could be changed if the need arises. 
+
 
 ### Tactics
 #### Performance
