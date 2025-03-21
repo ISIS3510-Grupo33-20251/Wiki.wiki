@@ -34,6 +34,12 @@ Knowing when students typically use flashcards helps tailor engagement strategie
 **Type: 5 (Combination of User Behavior and Feature Optimization – Types 2 & 3)**  
 Determining where users spend the most time helps prioritize enhancements and marketing efforts. If the majority of engagement happens within task management, the app can expand features such as AI-powered scheduling, progress tracking, or calendar integration. This question combines user behavior analysis (Type 2) with feature improvement strategies (Type 3) to drive meaningful upgrades and retention.
 
+### 6. Which of my friends am I most likely to come across?
+**Type: 2 (User Behavior and Interaction – Feature Visible in the UI)**  
+This question is directly tied to a **feature shown in the app's user interface**, which displays a ranked list of friends ordered by proximity. The closer a friend is, the higher they appear on the list. This allows users to **take advantage of the information in real time** — for example, by deciding whether to meet up or study together. Since this question reflects user interaction with contextual information for personal decision-making, it is classified as Type 2.
+
+
+
 
 📌 *If changes were made based on feedback, include a comment explaining them.*  
 📌 *Mandatory for Viva Voce presentation.*
