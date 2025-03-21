@@ -39,7 +39,10 @@ If updates are infrequent, the app may need better UX design, AI-based schedulin
 We designed an **analytics stack/pipeline** that supports the implementation of business questions.
 
 **Analytics Pipeline Diagram:**  
-![Analytics Pipeline](./Analytics_Pipeline.png)
+
+![Analytics pipeline](https://github.com/user-attachments/assets/f477bf3c-11b6-45ec-8309-51f95e8ef7f9)
+
+Link: https://lucid.app/lucidchart/ad8e70c5-eda7-4375-b137-3f864972eba5/edit?viewport_loc=-399%2C-320%2C4047%2C1910%2Cqvq3TUr-5Ipm&invitationId=inv_362fed56-5389-4457-be36-b972214d5697
 
 📌 *Ensure the pipeline follows the course guidelines and analytics best practices.*
 
