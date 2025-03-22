@@ -10,6 +10,8 @@ The **Sprint 2** deliverable focuses on implementing key functionalities, busine
 ---
 
 ## **Deliverable Breakdown**  
+Kotlin app: https://github.com/ISIS3510-Grupo33-20251/group33_kotlin
+Dart app: https://github.com/ISIS3510-Grupo33-20251/group33_dart
 
 ### **1. Business Questions (BQ) [0 Points]**
 We list all **business questions** (BQ) that will be implemented in this sprint, specifying their **type** and providing a rationale if necessary.
