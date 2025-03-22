@@ -200,3 +200,7 @@ We present and justify **all implemented features** per platform, including:
 🕒 Edits after the deadline (checked via GitHub) will result in a grade of **0**.  
 
 For any questions, **contact the TAs or professors during office hours**.
+
+## **Ethics component (46 Points)**
+
+The video commenting on the ethical implications for this sprint can be found here: [Video](https://youtu.be/8J8hCiGFa_E)
