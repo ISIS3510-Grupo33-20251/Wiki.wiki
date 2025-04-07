@@ -13,7 +13,7 @@ Welcome to the project wiki! Here you will find all the documentation for each M
 ## Available Sprints
 - [**SPRINT 1**](./Sprint1)
 - [**SPRINT 2**](./Sprint2)
-
+- [**SPRINT 3**](./SPRINT3)
 
 ## Navigation
 Use the links provided above to navigate through the different MS pages.
