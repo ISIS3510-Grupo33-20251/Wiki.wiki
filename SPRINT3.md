@@ -1,0 +1,137 @@
+# Sprint 3 - App Implementation and Definition
+
+## Overview  
+The **Sprint 3** deliverable focuses on building upon the functionalities and business questions from Sprint 2. This includes new strategies for **concurrency, local storage, caching, and eventual connectivity**, all documented in the GitHub Wiki and demonstrated in the oral exam.
+
+### **Deadline:** April 25th, 2025  
+**Deliverable:** Sprint 3 Wiki + Oral exam  
+**Total Points:** 125 individual points (deliverable + Viva Voce)  
+
+---
+
+## **Deliverable Breakdown**  
+
+### **1. Sprint 2 Features Completion (Mandatory)**
+If not completed yet, finish all Sprint 2 features. If feedback was given during the oral exam, those improvements must be implemented.
+
+---
+
+### **2. Eventual Connectivity Strategy [15 Points]**
+Describe the **eventual connectivity** scenarios your app manages. Include:
+
+- The scenarios identified
+- The selected strategy and rationale
+- Evidence of how the app behaves in offline/unstable scenarios
+
+📌 *This section is evaluated in the Wiki.*
+
+---
+
+### **3. Business Questions (BQ) [10 Points]**
+Each team member must implement **1 different business question**. These questions must be new (not used in Sprint 2) and ideally come from the Sprint 1 definition.
+
+📌 *Evaluated during the Viva Voce.*
+
+---
+
+### **4. Multi-threading/Concurrency Strategy [20 Points]**
+Each mobile app must include **at least one** multi-threading or concurrency strategy.
+
+- If not required by Sprint 2 features, implement a new functionality to demonstrate it.
+
+📌 *Evaluated during the Viva Voce.*
+
+---
+
+### **5. Local Storage Strategy [20 Points]**
+Each app must implement **at least one** strategy for local storage.
+
+- If not relevant to Sprint 2 features, include a new functionality.
+
+📌 *Evaluated during the Viva Voce.*
+
+---
+
+### **6. Eventual Connectivity in All Features [20 Points]**
+All app features must include their **own eventual connectivity strategy**.
+
+- If not applicable to previous features, add new functionality to demonstrate this.
+
+📌 *Evaluated during the Viva Voce.*
+
+---
+
+### **7. Caching Strategy [20 Points]**
+Each app must implement **at least one** caching strategy.
+
+- Add a new functionality if Sprint 2 features do not require caching.
+
+📌 *Evaluated during the Viva Voce.*
+
+---
+
+### **8. Team Cross-Understanding [20 Points]**
+Every team member must be able to explain all strategies implemented by other teammates on the **same platform**:
+
+- Local storage  
+- Eventual connectivity  
+- Caching  
+- Multi-threading  
+
+📌 *Evaluated during the Viva Voce.*
+
+---
+
+### **9. Features and Design Documentation (Mandatory in Wiki)**
+You must document the following in the Wiki. Without this, you will receive **0 points** for both the deliverable and oral exam:
+
+- ✅ All features from Sprint 2 and Sprint 3
+- ✅ BQs implemented in this sprint
+- ✅ Eventual connectivity strategy(ies)
+- ✅ Local storage strategy(ies)
+- ✅ Multi-threading strategy(ies)
+- ✅ Caching strategy(ies)
+
+📌 *Send a message in Teams `#deliverables` channel:*  
+`We group <GroupX>, in the platform <platformY> sent an apk with the name of <apkName>.`
+
+---
+
+### **10. Real Device Requirement**
+Your app must work on a **real mobile device**, not an emulator. All team members must be ready to demonstrate this during the Viva Voce.
+
+---
+
+### **11. App Submission Guidelines**
+You can take up to **10 extra minutes after the deadline** to:
+
+- 🔹 Share the **Android APK** via Firebase invitation  
+  - Instructions: [Firebase App Distribution](https://firebase.google.com/docs/app-distribution/android/distribute-console)  
+  - Notify in Teams with:  
+    `We group <GroupX>, in the platform <platformY> sent an apk with the name of <apkName>.`
+
+- 🔹 For **iOS**, instructions will be given in class and on Teams.
+
+📌 *Each bug found during testing deducts **0.3 points** from your sprint score.*
+
+---
+
+## **Ethics & Process Competences**
+
+- **Ethics:** Max 46 points – Follow syllabus & competence sheet.  
+- **Team Collaboration:** Use GitHub tools for coordination (e.g., commits, issues, milestones).  
+- **Individual Process:**
+  - ✅ [20 pts] High-quality written artifacts
+  - ✅ [20 pts] Proper use of GitHub tools (Kanban, squash & merge, issues, etc.)
+
+📌 *If there's no evidence of using repository tools, you will get **0** for the sprint deliverable and be disqualified from the oral exam.*
+
+---
+
+## **Final Notes**
+📌 **Important Guidelines:**  
+✅ Submit the Wiki and APK link before the deadline.  
+🕒 GitHub timestamps will be checked (GMT-0 vs. deadline GMT-5).  
+❌ Late commits, missing wiki content, or incorrect submissions = **grade of 0**.  
+
+For any questions, **consult your TA or professor during office hours**.
