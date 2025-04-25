@@ -83,6 +83,17 @@ Each mobile app must include **at least one** multi-threading or concurrency str
 
 - If not required by Sprint 2 features, implement a new functionality to demonstrate it.
 
+Isolates.
+
+To efficiently manage background tasks and maintain app responsiveness, the app employs Dart isolates for concurrent operations, particularly for verifying internet connectivity without blocking the main UI thread. The ActionQueueManager uses a singleton pattern to handle a persistent action queue that stores create, update, and delete operations on notes. When initialized, it launches a periodic internet check using a separate isolate (checkConnectionInIsolate) to monitor connectivity status. If a connection is available, it triggers the queue processor, which sequentially executes queued actions. This asynchronous design ensures that network checks and queued operations run independently of the main app flow, improving performance and reliability—especially in unstable or offline environments. The use of isolates for concurrency, combined with timers and persistent local storage, allows the app to remain reactive and synchronized even across app sessions or device restarts.
+
+![image](https://github.com/user-attachments/assets/9f5c05cd-a1ed-4eae-ab9d-198512f41bc1)
+
+Future/async:
+Future and async are used to manage asynchronous execution, allowing the app to perform non-blocking operations such as reading from local storage, checking connectivity, and communicating with the server. These constructs act like lightweight threads, enabling tasks like loadActionQueue(), saveActionQueue(), and API calls to run in the background without freezing the UI. For instance, methods like addAction, _processQueue, and _checkConnection are marked as async to await long-running operations, ensuring smooth sequencing and efficient resource use. This approach avoids explicit thread management while still achieving concurrency through Dart’s event loop and task scheduling system.
+![image](https://github.com/user-attachments/assets/c33245d2-ce11-48b0-b222-c6928b2a6b1e)
+
+
 📌 *Evaluated during the Viva Voce.*
 
 ---
