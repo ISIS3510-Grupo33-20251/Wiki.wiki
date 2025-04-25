@@ -47,6 +47,23 @@ This strategy ensures a seamless user experience and data consistency, even in o
 
 [Evidence of how the app behaves in offline/unstable scenarios](https://youtube.com/shorts/KRiMYjEdWho?si=2sq-t5pn508nQKZu)
 
+Flashcards:
+
+The scenarios identified:
+
+- No internet connection at the time of flashcard request
+- Slow or unstable network response while fetching flashcards
+
+The selected strategy and rationale:
+Strategy: Online-first flashcard generation with cached fallback.
+
+- When the user initiates a flashcard generation, the app first attempts to fetch the content from the remote server (online).
+- If the server is unreachable or there is no internet connection, it falls back to cached flashcards previously stored on the device.
+- Flashcards from previous sessions are stored locally (Caché) to ensure that offline access remains useful.
+
+This approach ensures that users receive the most up-to-date content when online, while maintaining functional continuity offline. It also improves performance in low-connectivity areas and enhances user trust by always returning a result.
+
+[Evidence of how the app behaves in offline/unstable scenarios](https://youtube.com/shorts/bvSiSwJY1uQ?si=NfhmtHXr4IYuDgKq)
 
 📌 *This section is evaluated in the Wiki.*
 
