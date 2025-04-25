@@ -23,6 +23,31 @@ Describe the **eventual connectivity** scenarios your app manages. Include:
 - The selected strategy and rationale
 - Evidence of how the app behaves in offline/unstable scenarios
 
+
+Notes:
+
+The scenarios identified:
+- No internet connection on app launch
+- Unstable or intermittent connectivity during usage
+- Loss of connection after performing offline actions (create/update/delete notes)
+- App closed before internet is restored
+
+
+The selected strategy and rationale
+Strategy: Internet fallback to persistent local storage with offline queueing.
+
+- When the app launches, it attempts to fetch notes from the server.
+- If no internet connection is available or an error occurs, it gracefully loads data from local storage.
+- All user actions (create/update/delete notes) are stored in a persistent queue if the app is offline.
+- Once the device regains internet connectivity, the queued actions are automatically sent to the server in order.
+- The queue persists across sessions, ensuring that even if the app is closed before connectivity is restored, changes are not lost.
+
+This strategy ensures a seamless user experience and data consistency, even in offline or unreliable network conditions. It also improves reliability by guaranteeing that user actions are eventually synchronized without requiring constant connectivity.
+
+
+[Evidence of how the app behaves in offline/unstable scenarios](https://youtube.com/shorts/KRiMYjEdWho?si=2sq-t5pn508nQKZu)
+
+
 📌 *This section is evaluated in the Wiki.*
 
 ---
