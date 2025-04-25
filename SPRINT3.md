@@ -72,6 +72,8 @@ This approach ensures that users receive the most up-to-date content when online
 ### **3. Business Questions (BQ) [10 Points]**
 Each team member must implement **1 different business question**. These questions must be new (not used in Sprint 2) and ideally come from the Sprint 1 definition.
 
+Type 2: What percentage of my total notes does each subject represent?
+
 📌 *Evaluated during the Viva Voce.*
 
 ---
