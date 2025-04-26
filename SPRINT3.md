@@ -71,6 +71,27 @@ This approach ensures that users receive the most up-to-date content when online
 
 [Evidence of how the app behaves in offline/unstable scenarios](https://youtube.com/shorts/bvSiSwJY1uQ?si=NfhmtHXr4IYuDgKq)
 
+Authentication:
+The scenario identified:
+
+- No internet connection at the time of the login or register
+
+Strategy: The authentication system implements offline handling by preventing login and registration attempts when the device is offline. The app monitors network status through a NetworkConnectivityObserver and displays appropriate error messages when users attempt authentication actions without connectivity. When connectivity is restored, users can retry their authentication requests, with the system ensuring no sensitive operations occur until a stable connection is established. This prevents potential data inconsistencies and security issues that could arise from attempting authentication operations in offline mode. This is the error message the users will see:
+![image](https://github.com/user-attachments/assets/7d9e3f55-8a6b-4b7b-8dfc-7a5cb5925009)
+
+Meetings and friends:
+The scenario identified:
+
+- No internet connection at the time of adding a meetings
+- Unstable or slow internet at the moment of seeing the schedule
+- No internet when opening the app to check the schedule
+- No internet at the moment of adding a friend
+
+Strategy: The app implements robust offline support for both meetings and friends features. For meetings, the system uses Room database caching to store meeting data locally, allowing users to view their schedules even when offline. When connectivity is lost, the app automatically switches to displaying cached data while showing an indicator that the information may not be up-to-date. Upon reconnection, the system refreshes data from the server in the background. Similarly, the friends feature caches friend lists and locations in Room database, enabling users to view friend information offline. When online, friend requests and location updates are processed normally, but when offline, these operations are prevented with appropriate user feedback (as it can be seen in the following image), ensuring data integrity across sessions.
+![image](https://github.com/user-attachments/assets/1c8b57a8-a8a3-45c3-8b2c-170868cfcb87)
+
+
+
 📌 *This section is evaluated in the Wiki.*
 
 ---
