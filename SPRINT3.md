@@ -99,7 +99,12 @@ Strategy: The app implements robust offline support for both meetings and friend
 ### **3. Business Questions (BQ) [10 Points]**
 Each team member must implement **1 different business question**. These questions must be new (not used in Sprint 2) and ideally come from the Sprint 1 definition.
 
-Type 2: What percentage of my total notes does each subject represent?
+Implemented BQ: 
+
+What percentage of my total notes does each subject represent?
+Which friends are closest to me based on my last known location?
+What are the most popular flashcard decks among users?
+What is the most common time for students to schedule study sessions?
 
 📌 *Evaluated during the Viva Voce.*
 
