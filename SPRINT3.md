@@ -102,7 +102,8 @@ Strategy: The app implements robust offline support for both meetings and friend
 
 Authentication
 Eventual connectivity is managed during authentication as follows: if a user attempts to log in or register without an internet connection, a warning message will appear indicating that there is no internet connection. As shown below:
-![image](https://github.com/user-attachments/assets/3c4c4ff5-041f-4989-a8e1-846f3c375b37)
+<img src="https://github.com/user-attachments/assets/3c4c4ff5-041f-4989-a8e1-846f3c375b37" width="300">
+
 
 
 📌 *This section is evaluated in the Wiki.*
