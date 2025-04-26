@@ -208,6 +208,8 @@ You can take up to **10 extra minutes after the deadline** to:
 
 📌 *If there's no evidence of using repository tools, you will get **0** for the sprint deliverable and be disqualified from the oral exam.*
 
+Ethic video: https://youtu.be/XWdFmFs9UCk
+
 ---
 
 ## **Final Notes**
