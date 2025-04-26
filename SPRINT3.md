@@ -100,6 +100,9 @@ The scenario identified:
 Strategy: The app implements robust offline support for both meetings and friends features. For meetings, the system uses Room database caching to store meeting data locally, allowing users to view their schedules even when offline. When connectivity is lost, the app automatically switches to displaying cached data while showing an indicator that the information may not be up-to-date. Upon reconnection, the system refreshes data from the server in the background. Similarly, the friends feature caches friend lists and locations in Room database, enabling users to view friend information offline. When online, friend requests and location updates are processed normally, but when offline, these operations are prevented with appropriate user feedback (as it can be seen in the following image), ensuring data integrity across sessions.
 ![image](https://github.com/user-attachments/assets/1c8b57a8-a8a3-45c3-8b2c-170868cfcb87)
 
+Authentication
+Eventual connectivity is managed during authentication as follows: if a user attempts to log in or register without an internet connection, a warning message will appear indicating that there is no internet connection. As shown below:
+![image](https://github.com/user-attachments/assets/3c4c4ff5-041f-4989-a8e1-846f3c375b37)
 
 
 📌 *This section is evaluated in the Wiki.*
