@@ -101,9 +101,12 @@ Each team member must implement **1 different business question**. These questio
 
 Implemented BQ: 
 
-What percentage of my total notes does each subject represent?
+What percentage of my total notes does each subject represent? 
+
 Which friends are closest to me based on my last known location?
+
 What are the most popular flashcard decks among users?
+
 What is the most common time for students to schedule study sessions?
 
 📌 *Evaluated during the Viva Voce.*
