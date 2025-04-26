@@ -98,11 +98,15 @@ The scenario identified:
 - No internet at the moment of adding a friend
 
 Strategy: The app implements robust offline support for both meetings and friends features. For meetings, the system uses Room database caching to store meeting data locally, allowing users to view their schedules even when offline. When connectivity is lost, the app automatically switches to displaying cached data while showing an indicator that the information may not be up-to-date. Upon reconnection, the system refreshes data from the server in the background. Similarly, the friends feature caches friend lists and locations in Room database, enabling users to view friend information offline. When online, friend requests and location updates are processed normally, but when offline, these operations are prevented with appropriate user feedback (as it can be seen in the following image), ensuring data integrity across sessions.
+
 Kotlin: 
+
 ![image](https://github.com/user-attachments/assets/1c8b57a8-a8a3-45c3-8b2c-170868cfcb87)
 Dart: 
+
 <img width="338" alt="Captura de pantalla 2025-04-26 a la(s) 1 37 20 a m" src="https://github.com/user-attachments/assets/d86aee7c-aacb-4d95-8710-a35b0265475c" />
 Aditionally, when a person wants to look at their friends location but has no internet, the system gets the last known location from the cache to calculate the distance, and shows the friends sorted from closest to furthest. 
+
 Authentication
 Eventual connectivity is managed during authentication as follows: if a user attempts to log in or register without an internet connection, a warning message will appear indicating that there is no internet connection. As shown below:
 <img src="https://github.com/user-attachments/assets/3771def0-1455-43f2-8050-94aaf06f1fe2" width="300">
