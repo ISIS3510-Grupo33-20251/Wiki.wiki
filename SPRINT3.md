@@ -166,7 +166,14 @@ Each app must implement **at least one** strategy for local storage.
 
 - If not relevant to Sprint 2 features, include a new functionality.
 
+The app uses Hive as its main local storage strategy to persist structured data efficiently. Hive is a lightweight, high-performance NoSQL database built in pure Dart, allowing the app to store and retrieve user notes, cached friends, and action queues without requiring internet access. By leveraging Hive, the app ensures offline availability of critical user information, maintaining seamless functionality even during connectivity losses. Hive's speed and simplicity enable quick read/write operations, supporting a responsive user experience both online and offline.
+For example, friends are loaded into the local storage so that when the device has no internet, the user might still see their friends and how far they are. 
+
+<img width="574" alt="Captura de pantalla 2025-04-26 a la(s) 1 51 26 a m" src="https://github.com/user-attachments/assets/fa252227-88ed-4d80-90c6-16a430e586e0" />
+
+
 📌 *Evaluated during the Viva Voce.*
+
 
 ---
 
@@ -185,6 +192,10 @@ Each app must implement **at least one** caching strategy.
 - Add a new functionality if Sprint 2 features do not require caching.
 
 📌 *Evaluated during the Viva Voce.*
+
+The app implements a file-based caching strategy using the flutter_cache_manager package to temporarily store frequently accessed data such as the user's last known location and flashcards. This approach allows the app to quickly retrieve essential information without relying on immediate internet access, enhancing performance and supporting offline resilience. Cached data is stored as lightweight JSON files, ensuring minimal storage overhead while providing a smooth experience even in unstable or offline environments.
+
+<img width="511" alt="Captura de pantalla 2025-04-26 a la(s) 1 56 11 a m" src="https://github.com/user-attachments/assets/29b0b4b0-f386-465e-b12f-569342155770" />
 
 ---
 
