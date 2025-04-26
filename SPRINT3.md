@@ -3,6 +3,10 @@
 ## Overview  
 The **Sprint 3** deliverable focuses on building upon the functionalities and business questions from Sprint 2. This includes new strategies for **concurrency, local storage, caching, and eventual connectivity**, all documented in the GitHub Wiki and demonstrated in the oral exam.
 
+Kotlin app: https://github.com/ISIS3510-Grupo33-20251/group33_kotlin
+
+Dart app: https://github.com/ISIS3510-Grupo33-20251/group33_dart
+
 ### **Deadline:** April 25th, 2025  
 **Deliverable:** Sprint 3 Wiki + Oral exam  
 **Total Points:** 125 individual points (deliverable + Viva Voce)  
