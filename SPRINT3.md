@@ -105,9 +105,11 @@ Kotlin:
 Dart: 
 
 <img width="338" alt="Captura de pantalla 2025-04-26 a la(s) 1 37 20 a m" src="https://github.com/user-attachments/assets/d86aee7c-aacb-4d95-8710-a35b0265475c" />
+
 Aditionally, when a person wants to look at their friends location but has no internet, the system gets the last known location from the cache to calculate the distance, and shows the friends sorted from closest to furthest. 
 
 Authentication
+
 Eventual connectivity is managed during authentication as follows: if a user attempts to log in or register without an internet connection, a warning message will appear indicating that there is no internet connection. As shown below:
 <img src="https://github.com/user-attachments/assets/3771def0-1455-43f2-8050-94aaf06f1fe2" width="300">
 
