@@ -14,6 +14,12 @@ The **Sprint 3** deliverable focuses on building upon the functionalities and bu
 ### **1. Sprint 2 Features Completion (Mandatory)**
 If not completed yet, finish all Sprint 2 features. If feedback was given during the oral exam, those improvements must be implemented.
 
+For Sprint 3, the features that are implemented in the app are:
+- Friends feature and localization tracker for them.
+- Schedule feature to create meetings, including recurring ones
+- Authentication
+- Note taking feature and flashcards feature based on notes that have been done.
+
 ---
 
 ### **2. Eventual Connectivity Strategy [15 Points]**
