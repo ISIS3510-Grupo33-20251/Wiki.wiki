@@ -259,6 +259,52 @@ The local state update approach was chosen and justified for the following reaso
 4.  **Maintains Data Consistency**: The backend is still updated first, ensuring data integrity. The local update reflects the changes made, keeping the UI synchronized.
 5.  **Simplicity**: The implementation involves standard list manipulation and state management practices in Flutter, making it relatively easy to implement and maintain.
 6.  **Targeted Impact**: This optimization specifically targets the edit operation's performance without requiring a complete overhaul of the data fetching or state management architecture.
+
+### Calculator Optimizations
+
+<img width="358" alt="Screenshot 2025-05-23 at 11 22 50 PM" src="https://github.com/user-attachments/assets/3ec86c31-d0a6-459a-b3e7-9b3c9a00f5ca" />
+<img width="358" alt="Screenshot 2025-05-23 at 11 26 29 PM" src="https://github.com/user-attachments/assets/42be3b37-ea0b-4221-bc30-7b7d93527f03" />
+
+
+For the calculator functionality there were two main optimizations performed.
+
+Micro-optimization 1:
+
+Before:
+<img width="582" alt="Screenshot 2025-05-23 at 11 31 15 PM" src="https://github.com/user-attachments/assets/8b24adc2-2437-4d18-bbcf-eca518ec1d34" />
+
+After:
+
+<img width="582" alt="Screenshot 2025-05-23 at 11 31 47 PM" src="https://github.com/user-attachments/assets/73579fe7-11f0-45f3-86d2-e65d1cee9e4b" />
+
+This optimization improves both readability and efficiency by combining the creation and configuration of TextEditingController instances in a single step. By initializing and adding listeners inline using the cascade operator (..), we reduce repetitive code and ensure that the logic remains encapsulated and easier to maintain within the setState block. This pattern also minimizes potential errors from separating controller setup and listener binding.
+
+Micro-optimization 2:
+
+Before:
+
+<img width="558" alt="Screenshot 2025-05-23 at 11 36 57 PM" src="https://github.com/user-attachments/assets/79ba8e18-35ed-464d-8309-96b372ffb2c0" />
+
+After:
+
+<img width="558" alt="Screenshot 2025-05-23 at 11 37 27 PM" src="https://github.com/user-attachments/assets/ce9eb448-f835-43b6-a2a0-3819fa11396a" />
+
+Moving calculation logic outside the setState block enhances performance and code clarity. setState should only be used to update the UI, not to perform complex logic. By isolating the result computation first and then updating the state in a single call, we reduce unnecessary UI rebuilds and make the code easier to debug and test. This approach aligns better with Flutter's best practices for reactive UI updates.
+
+Performance Before:
+
+<img width="1407" alt="Screenshot 2025-05-23 at 11 27 03 PM" src="https://github.com/user-attachments/assets/0240827c-a9fc-4769-b704-dea55844d45f" />
+
+<img width="1407" alt="Screenshot 2025-05-23 at 11 27 41 PM" src="https://github.com/user-attachments/assets/df7b99f7-ad99-4c31-967d-b2069af4b1b6" />
+
+Performance After:
+
+<img width="1406" alt="Screenshot 2025-05-23 at 11 38 49 PM" src="https://github.com/user-attachments/assets/59c24179-9b3e-46cc-bccc-10e93906b001" />
+
+<img width="1288" alt="Screenshot 2025-05-23 at 11 38 37 PM" src="https://github.com/user-attachments/assets/bc77cf8a-9300-49f6-9aea-981b5a804038" />
+
+The performance improvements in GPU and storage are evident from the graphs, which show a significant increase in rendering speed and data throughput. GPU enhancements have led to smoother animations and faster graphical computations, reducing frame drops and improving user experience in graphics-intensive tasks. Meanwhile, storage performance has improved through faster read/write speeds and reduced latency, which is especially noticeable in quicker app launches and faster data loading times. Together, these upgrades contribute to a more responsive and efficient system, capable of handling demanding workloads with ease.
+ 
  
 
 📌 *Evaluated in the Wiki.*
