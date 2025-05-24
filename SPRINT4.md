@@ -140,7 +140,7 @@ You must document the following in your Wiki (no Wiki = grade of 0):
 
 ---
 
-All features: 
+## All features: 
 S2: 
 | Feature | Description |
 |---------|-------------|
@@ -165,6 +165,33 @@ S4:
 | Grade Calculator      | This feature allows the user to calculate their final grade based on subjects or components, each with a name, percentage, and value. It helps students track their academic performance easily. |
 | Reminders             | This feature allows the user to set custom reminders for tasks, exams, or study sessions. It improves productivity and planning. |
 | Kanban                | This feature provides a visual task board where the user can organize their activities in columns such as "To Do", "In Progress", and "Done", helping to manage academic workload more efficiently. |
+
+## Implemented BQ's 
+S2: 
+
+# Business Questions Overview
+
+| # | Business Question                                                                 | Type | Description |
+|---|-----------------------------------------------------------------------------------|------|-------------|
+| 1 | Which is the code feature where the app crashes frequently?                      | 1    | Identifies the most crash-prone feature to prioritize debugging and stability improvements, especially important for core academic planning functionalities. |
+| 2 | How often do users update their schedules (daily, weekly, monthly)?              | 3    | Assesses the engagement with the scheduling feature to detect usability or relevance issues and guide enhancements like better UX or external integrations. |
+| 3 | Which functionalities are being used the least in the app?                       | 3    | Reveals underused features that may need redesigning, improved integration, or removal to streamline the user experience and optimize development efforts. |
+| 4 | What is the most common time for students to study with the flashcard functionality? | 4    | Uncovers user behavior patterns to tailor engagement strategies, such as optimizing notifications or app performance during peak study hours. |
+| 5 | What functionality does the user spend the most time in the app?                 | 5    | Combines insights on user behavior and feature optimization to prioritize feature enhancements and strategic focus, based on actual usage. |
+| 6 | Which of my friends am I most likely to come across?                             | 2    | Relates to a real-time UI feature showing nearby friends, enhancing social interaction decisions and reflecting how users engage with contextual app data. |
+
+S3:
+
+| # | Business Question                                                               | Type | Description |
+|---|----------------------------------------------------------------------------------|------|-------------|
+| 1 | What percentage of my total notes does each subject represent?                  | 4    | Provides insight into how users distribute their notes across subjects, helping them manage focus areas and identify neglected topics. Useful for personalized suggestions and academic tracking. |
+| 2 | Which friends are closest to me based on my last known location?                | 2    | Reflects real-time social proximity based on location data, supporting spontaneous meetups or collaborative study opportunities. Drives user interaction with social features. |
+| 3 | What are the most popular flashcard decks among users?                          | 4    | Highlights trending content to promote community engagement and recommend useful resources to new or returning users. Encourages discovery of effective learning material. |
+| 4 | What is the most common time for students to schedule study sessions?           | 4    | Reveals behavioral patterns for planning study sessions, allowing the app to offer smart scheduling suggestions and optimize server load during peak hours. |
+| 5 | When was the last time the calendar successfully synchronized with the server?  | 1    | Tracks system performance and synchronization reliability, helping detect sync failures and enhance trust in the app’s reliability for academic planning. |
+
+
+
 
 ### 8. Real Device Requirement
 Your app must work on a **real device**. Each team member must be able to present it in the oral exam.
