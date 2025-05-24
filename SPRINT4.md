@@ -151,7 +151,8 @@ Profiling the `edit_task` operation before any specific optimization revealed a 
 
 Based on the gathered data, the average time to complete a task edit operation was approximately **4526.88ms (around 4.5 seconds)** over 8 samples. This confirmed a significant delay in the process, contributing to a poor user experience.
 
-![Performance Before Optimization](<!-- INSERT LINK TO YOUR "BEFORE" PERFORMANCE STATISTICS IMAGE HERE -->)
+[image](https://github.com/user-attachments/assets/63feb578-153b-4a81-981b-0c80d1908b3b)
+
 *Caption: Performance Statistics before the task edit optimization, showing an average edit time of ~4.5 seconds.*
 
 Analysis of the code revealed that after successfully updating a task on the backend, the application was fetching the *entire list* of Kanban tasks again (`await _fetchKanbanTasks(_kanbanId!)`) to refresh the UI. This full data reload involved a network request and subsequent processing and rebuilding of the entire task list, which was the primary source of the observed delay.
