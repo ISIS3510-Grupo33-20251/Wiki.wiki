@@ -37,7 +37,53 @@ Propose and justify the value proposition of your app. This includes:
 - Implemented features  
 - Implemented business questions  
 - Revenue model  
+
+The application will adopt a freemium model, where essential features are free, and advanced functionalities are unlocked through a paid subscription. This model is structured to support students individually and in collaborative or institutional environments.
+Free Tier
+
+Users on the free plan will have access to:
+
+    * Authentication and basic user management.
+
+*     Note creation and editing.
+
+*     Flashcard generation using AI from class notes (limited number per month).
+
+*     Friend management and geolocation-based nearby friends feature.
+
+*     Scheduling meetings and events.
+
+*     Core kanban board usage (limited number of boards and tasks).
+
+*     Basic reminders and notifications.
+
+Premium Tier (Individual Subscription)
+
+Users who upgrade to a premium plan will benefit from:
+
+   *  Unlimited note storage and document editing.
+
+*     Unlimited AI-generated flashcards.
+
+*     Unlimited Kanban boards and tasks, with advanced filtering and progress tracking.
+
+*     Advanced grade calculator.
+*     Priority friend proximity updates and offline caching of location data.
 - Collected data  
+
+Data Type | Purpose | Related Features
+-- | -- | --
+Email and password | Used for secure user authentication and account management. | Authentication
+User location | To determine proximity to friends and enable nearby friend sorting. | Friends Nearby
+Class notes content | Processed to generate smart flashcards using AI. | Flashcards, Note Management
+Friend list | To manage friend requests and relationships within the app. | Add Friends
+Tasks and schedules | For scheduling meetings, organizing study tasks, and generating reminders. | Schedule, Kanban board, Reminders
+Academic grades | Inputted by users to calculate current averages and track performance. | Grade Calculator
+Reminders | Stored locally and remotely to notify users about tasks, exams, or events. | Reminders
+Notes metadata | Titles, timestamps, and tags to help organize and retrieve content efficiently. | Note Management
+Usage statistics (optional) | To improve feature recommendations and app experience (with user consent). | All features
+
+</body></html>
 
 Value Proposition
 Our app is designed to help students organize their academic lives more effectively through intelligent, context-aware tools. With features like the Grade Calculator, Reminders, and Kanban, the app provides a unified platform for managing academic responsibilities and improving student outcomes. The value lies in reducing stress, improving time management, and enabling users to make smarter decisions based on real-time data and academic performance.
