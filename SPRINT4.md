@@ -39,26 +39,27 @@ Propose and justify the value proposition of your app. This includes:
 - Revenue model  
 
 The application will adopt a freemium model, where essential features are free, and advanced functionalities are unlocked through a paid subscription. This model is structured to support students individually and in collaborative or institutional environments.
-Free Tier
+### Free Tier
 
 Users on the free plan will have access to:
 
-    * Authentication and basic user management.
-    * Note creation and editing.
-    * Flashcard generation using AI from class notes (limited number per month).
-    * Friend management and geolocation-based nearby friends feature. 
-    * Scheduling meetings and events.
-    * Core kanban board usage (limited number of boards and tasks).
-    * Basic reminders and notifications.
+- Authentication and basic user management.
+- Note creation and editing.
+- Flashcard generation using AI from class notes (limited number per month).
+- Friend management and geolocation-based nearby friends feature.
+- Scheduling meetings and events.
+- Core kanban board usage (limited number of boards and tasks).
+- Basic reminders and notifications.
 
-Premium Tier (Individual Subscription)
+### Premium Tier (Individual Subscription)
 
 Users who upgrade to a premium plan will benefit from:
-   * Unlimited note storage and document editing.
-   * Unlimited AI-generated flashcards.
-   * Unlimited Kanban boards and tasks, with advanced filtering and progress tracking.
-   * Advanced grade calculator.
-   * Priority friend proximity updates and offline caching of location data.
+
+- Unlimited note storage and document editing.
+- Unlimited AI-generated flashcards.
+- Unlimited Kanban boards and tasks, with advanced filtering and progress tracking.
+- Advanced grade calculator.
+- Priority friend proximity updates and offline caching of location data.
 - Collected data  
 
 Data Type | Purpose | Related Features
