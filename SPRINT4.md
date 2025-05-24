@@ -55,6 +55,8 @@ In the following picture is a preload of the important viewModels from the AppNa
 In the following picture we implement the use of remember for important variables, this makes the variables to be remembered in the screen even after switching screens, making the render faster for following renderings of the same screen. This strategy was used not only for these variables, but for all possible in the screen:
 ![image](https://github.com/user-attachments/assets/5541ab84-6966-4728-91b7-bded4eab861e)
 
+We applied the same kind of optimizations when possible in the other relevant screens.
+
 After these micro optimizations we ran the profiler again and found the following trace:
 ![image](https://github.com/user-attachments/assets/9d928770-796a-4db2-995c-0a1c58800fd6)
 
