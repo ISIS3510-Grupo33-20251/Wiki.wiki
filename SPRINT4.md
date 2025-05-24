@@ -39,6 +39,9 @@ Propose and justify the value proposition of your app. This includes:
 - Revenue model  
 - Collected data  
 
+Value Proposition
+Our app is designed to help students organize their academic lives more effectively through intelligent, context-aware tools. With features like the Grade Calculator, Reminders, and Kanban, the app provides a unified platform for managing academic responsibilities and improving student outcomes. The value lies in reducing stress, improving time management, and enabling users to make smarter decisions based on real-time data and academic performance.
+
 Sprint 4, the features that are implemented in the app are:
 
 | Feature               | Description |
