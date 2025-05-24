@@ -35,7 +35,6 @@ Sprint 3, the features that are implemented in the app are:
 |Schedule| This feature allows you to create meetings enven recurring ones. |
 |Note Management| This feature allows the user to create, modify, filter and delete notes for their clases, this notes are used for the flashcard functionality |
 
-Sprint 4, the features that are implemented in the app are: 
 
 Sprint 4, the features that are implemented in the app are:
 
