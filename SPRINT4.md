@@ -438,6 +438,10 @@ For local storage, the remainders works with a room database that stores the dat
 Multithreading for the reminders feature was used the same as with prior features, using IO dispatchers to fetch data from network concurrently as can be seen in the following snippet:*
 ![image](https://github.com/user-attachments/assets/2b76ba67-6fa7-4177-a3bc-121676beaec9)
 
+IN reminders, the cache was used so that the user could see their reminders in case they lost connection, these way they would see what was stored on cache. 
+ 
+<img width="479" alt="Captura de pantalla 2025-05-24 a la(s) 1 02 23 a m" src="https://github.com/user-attachments/assets/278ef611-5a77-4206-956b-cb90823440e2" />
+
 ### 8. Real Device Requirement
 Your app must work on a **real device**. Each team member must be able to present it in the oral exam.
 
