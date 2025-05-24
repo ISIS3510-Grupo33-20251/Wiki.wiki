@@ -35,6 +35,16 @@ Sprint 3, the features that are implemented in the app are:
 |Schedule| This feature allows you to create meetings enven recurring ones. |
 |Note Management| This feature allows the user to create, modify, filter and delete notes for their clases, this notes are used for the flashcard functionality |
 
+Sprint 4, the features that are implemented in the app are: 
+
+Sprint 4, the features that are implemented in the app are:
+
+| Feature               | Description |
+|-----------------------|-------------|
+| Grade Calculator      | This feature allows the user to calculate their final grade based on subjects or components, each with a name, percentage, and value. It helps students track their academic performance easily. |
+| Reminders             | This feature allows the user to set custom reminders for tasks, exams, or study sessions. It improves productivity and planning. |
+| Kanban                | This feature provides a visual task board where the user can organize their activities in columns such as "To Do", "In Progress", and "Done", helping to manage academic workload more efficiently. |
+
 
 
 📌 *Evaluated in the Wiki.*
