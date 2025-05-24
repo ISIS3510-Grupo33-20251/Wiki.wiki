@@ -24,6 +24,19 @@ Propose and justify the value proposition of your app. This includes:
 - Revenue model  
 - Collected data  
 
+Sprint 3, the features that are implemented in the app are:
+
+| Feature | Description |
+|---------|-------------|
+| Authentication | This feature allows the app to verify the identity of a user. |
+| Flashcards | This is a feature that allows the user to create flashcards from some class notes using AI. This is the implemented smart feature|
+| Friends Nearby | When finding the users friends, the app checks the location of the phone through the GPS sensor and finds the distance to their friends. Then this information is used to order the friends from closest to furthest. This feature is context aware, uses a sensor and answers a type 2 question. |
+| Add Friends | This feature allows the user to send friend requests and accept or deny friend requests they get. |
+|Schedule| This feature allows you to create meetings enven recurring ones. |
+|Note Management| This feature allows the user to create, modify, filter and delete notes for their clases, this notes are used for the flashcard functionality |
+
+
+
 📌 *Evaluated in the Wiki.*
 
 ---
