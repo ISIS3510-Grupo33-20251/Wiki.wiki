@@ -190,6 +190,16 @@ S3:
 | 4 | What is the most common time for students to schedule study sessions?           | 4    | Reveals behavioral patterns for planning study sessions, allowing the app to offer smart scheduling suggestions and optimize server load during peak hours. |
 | 5 | When was the last time the calendar successfully synchronized with the server?  | 1    | Tracks system performance and synchronization reliability, helping detect sync failures and enhance trust in the app’s reliability for academic planning. |
 
+S4:
+
+# Additional Implemented Business Questions (Reminders, Grades, Tasks)
+
+| # | Business Question                                                                                      | Type | Description |
+|---|---------------------------------------------------------------------------------------------------------|------|-------------|
+| 1 | What grade do I need on the remaining percentage to reach my target final grade?                       | 4    | Supports academic goal tracking by calculating the required score to achieve a desired final grade. Helps users plan study efforts and evaluate performance gaps. |
+| 2 | What percentage of the created reminders are being deleted?                                            | 3    | Monitors reminder usage trends to identify potential usability issues, cluttered UX, or irrelevant notifications that lead to deletion. Informs improvements to feature design. |
+| 3 | How many of my reminders have I completed?                                                             | 4    | Measures user productivity and engagement with time management tools, useful for tracking habit formation and promoting continued app use. |
+| 4 | How are my tasks distributed by status (To Do, In Progress, Done) and priority (High, Medium, Low)?    | 4    | Offers detailed insight into task management patterns, helping users visualize workload and prioritize better. Supports dashboard metrics and personal productivity analysis. |
 
 
 
