@@ -74,7 +74,7 @@ Reminders | Stored locally and remotely to notify users about tasks, exams, or e
 Notes metadata | Titles, timestamps, and tags to help organize and retrieve content efficiently. | Note Management
 Usage statistics (optional) | To improve feature recommendations and app experience (with user consent). | All features
 
-</body></html>
+
 
 Value Proposition
 Our app is designed to help students organize their academic lives more effectively through intelligent, context-aware tools. With features like the Grade Calculator, Reminders, and Kanban, the app provides a unified platform for managing academic responsibilities and improving student outcomes. The value lies in reducing stress, improving time management, and enabling users to make smarter decisions based on real-time data and academic performance.
