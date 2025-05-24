@@ -50,19 +50,6 @@ Sprint 4, the features that are implemented in the app are:
 | Reminders             | This feature allows the user to set custom reminders for tasks, exams, or study sessions. It improves productivity and planning. |
 | Kanban                | This feature provides a visual task board where the user can organize their activities in columns such as "To Do", "In Progress", and "Done", helping to manage academic workload more efficiently. |
 
-#### Eventual Connectivity for new features
-For the reminders feature, the eventual connectivity works in the same way than meetings or features. It first looks for network data and then caches the data and storages the data in a room database (we will take a deeper look next). When the app doesn't have internet, it detects it and shows a visual notification:
-![image](https://github.com/user-attachments/assets/f50bedd3-f848-4a6d-b20a-fbdfa1ad6f6b)
-
-#### Local storage for new features
-For the remainders feature, it works with a room database that stores the data after fetching data from network. The reminders DAO was implemented to manage operations between the app and the room database and is checked if there is no internet when trying to fetch reminders from network:
-![image](https://github.com/user-attachments/assets/9cd3ea1c-2c59-4801-9712-dc7521c6ddf7)
-
-#### Multithreading for new features
-Multithreading for the reminders feature was used the same as with prior features, using IO dispatchers to fetch data from network concurrently as can be seen in the following snippet:*
-![image](https://github.com/user-attachments/assets/2b76ba67-6fa7-4177-a3bc-121676beaec9)
-
-
 
 
 Sprint 4 - Implemented Business Questions 
@@ -212,6 +199,15 @@ S4:
 The Grade Calculator in our app is designed to provide students with a reliable and seamless experience, even in environments with unstable or no internet connection. It uses eventual connectivity, meaning the app continuously checks for internet availability and informs the user in real-time whether they are online or offline. This ensures that users always know the current network status and can trust that their actions will be properly synced when connectivity is restored.
 
 Additionally, the calculator implements local storage using Room, allowing it to temporarily store data about each subject—including the grade percentage and current score—on the user's device. This enables students to view and update their grades without interruption, even while offline. Once a stable internet connection is detected, all locally saved data is synchronized with the remote server, ensuring data consistency and reliability.
+
+For the reminders feature, the eventual connectivity works in the same way than meetings or features. It first looks for network data and then caches the data and storages the data in a room database (we will take a deeper look next). When the app doesn't have internet, it detects it and shows a visual notification:
+![image](https://github.com/user-attachments/assets/f50bedd3-f848-4a6d-b20a-fbdfa1ad6f6b)
+
+For local storage, the remainders works with a room database that stores the data after fetching data from network. The reminders DAO was implemented to manage operations between the app and the room database and is checked if there is no internet when trying to fetch reminders from network:
+![image](https://github.com/user-attachments/assets/9cd3ea1c-2c59-4801-9712-dc7521c6ddf7)
+
+Multithreading for the reminders feature was used the same as with prior features, using IO dispatchers to fetch data from network concurrently as can be seen in the following snippet:*
+![image](https://github.com/user-attachments/assets/2b76ba67-6fa7-4177-a3bc-121676beaec9)
 
 ### 8. Real Device Requirement
 Your app must work on a **real device**. Each team member must be able to present it in the oral exam.
