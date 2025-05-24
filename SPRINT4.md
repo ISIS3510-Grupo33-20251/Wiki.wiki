@@ -96,27 +96,7 @@ Sprint 4 - Implemented Business Questions
 - How many of my reminders have I completed?
 - How are my tasks distributed by status (To Do, In Progress, Done) and priority (High, Medium, Low)?
 
-Previous Questions: 
-1. Which is the code feature where the app crashes frequently?
-2. How often do users update their schedules (daily, weekly, monthly)?
 
-3. Which functionalities are being used the least in the app?
-
-4. What is the most common time for students to study with the flashcard functionality?
-
-5. What functionality does the user spend the most time in the app?
-
-6. Which of my friends am I most likely to come across?
-
-7. What percentage of my total notes does each subject represent?
-
-8. How many friends do I have? 
-
-9.What are the most popular flashcard decks among users?
-
-10.What is the most common time for students to schedule study sessions?
-
-11.When was the last time the calendar successfully synchronized with the server?"
 
 📌 *Evaluated in the Wiki.*
 
