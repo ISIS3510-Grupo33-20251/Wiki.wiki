@@ -189,10 +189,10 @@ S4:
 
 | # | Business Question                                                                                      | Type | Description |
 |---|---------------------------------------------------------------------------------------------------------|------|-------------|
-| 1 | What grade do I need on the remaining percentage to reach my target final grade?                       | 4    | Supports academic goal tracking by calculating the required score to achieve a desired final grade. Helps users plan study efforts and evaluate performance gaps. |
+| 1 | What grade do I need on the remaining percentage to reach my target final grade?                       | 2    | Supports academic goal tracking by calculating the required score to achieve a desired final grade. Helps users plan study efforts and evaluate performance gaps. |
 | 2 | What percentage of the created reminders are being deleted?                                            | 3    | Monitors reminder usage trends to identify potential usability issues, cluttered UX, or irrelevant notifications that lead to deletion. Informs improvements to feature design. |
-| 3 | How many of my reminders have I completed?                                                             | 4    | Measures user productivity and engagement with time management tools, useful for tracking habit formation and promoting continued app use. |
-| 4 | How are my tasks distributed by status (To Do, In Progress, Done) and priority (High, Medium, Low)?    | 4    | Offers detailed insight into task management patterns, helping users visualize workload and prioritize better. Supports dashboard metrics and personal productivity analysis. |
+| 3 | How many of my reminders have I completed?                                                             | 2    | Measures user productivity and engagement with time management tools, useful for tracking habit formation and promoting continued app use. |
+| 4 | How are my tasks distributed by status (To Do, In Progress, Done) and priority (High, Medium, Low)?    | 2    | Offers detailed insight into task management patterns, helping users visualize workload and prioritize better. Supports dashboard metrics and personal productivity analysis. |
 
 # Eventual Conectivity, Local Storage, Caching and multi-threading strategies for new features 
 
