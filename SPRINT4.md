@@ -34,6 +34,11 @@ Design, implement, and justify at least one micro-optimization strategy:
 - Show performance results and code snippets before/after  
 - Justify the choice of optimization  
 
+*Kotlin optimizations*
+The profiling on Kotlin was done using the following test scenario: logging in, creating a meeting, seeing friends and their positions, going back to the reminders screen and create a reminder. This scenario showed peaks for CPU usage of up to almost 50% and, opposed to what we thought, the CPU usage peaks are not during functionalities, but when rendering screens, in the following picture, we can see a CPU peak in detail, where we see that the only thread that is being overused is the RenderThread. The other peaks that can be seen in the trace correspond to screen changes, when the thread has to render many UI elements.
+![image](https://github.com/user-attachments/assets/b30a859e-037d-49f9-b6ed-1569e2504268)
+ 
+
 📌 *Evaluated in the Wiki.*
 
 ---
