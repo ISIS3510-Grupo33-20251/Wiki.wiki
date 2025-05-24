@@ -442,6 +442,105 @@ IN  the Flutter app, the cache was used so that the user could see their reminde
  
 <img width="479" alt="Captura de pantalla 2025-05-24 a la(s) 1 02 23 a m" src="https://github.com/user-attachments/assets/278ef611-5a77-4206-956b-cb90823440e2" />
 
+## Kanban Application Strategies Overview
+
+This section outlines the key strategies implemented in this Flutter Kanban application to handle connectivity, local storage, concurrency, and caching, ensuring a robust and responsive user experience, including offline capabilities.
+
+### 1. Eventual Connectivity Strategy
+
+*   **Purpose:** To enable users to interact with the Kanban board even when offline and automatically synchronize their changes with the backend once network connectivity is re-established. This ensures data consistency over time.
+*   **Implementation:**
+    *   **Connectivity Monitoring:** The `connectivity_plus` package is used to track network status (`_isOffline` state variable).
+    *   **View Routing:** The main `KanbanView` dynamically renders either `KanbanViewOnline` or `KanbanViewOffline` based on the `_isOffline` status.
+    *   **Offline Operations:** When offline, all task manipulations (create, edit, delete, status change) update a local copy of tasks and queue the intended actions in a local storage queue.
+    *   **Action Queue:** A list of pending operations is stored locally. Each item in the queue describes the `action` (e.g., 'add', 'edit', 'delete') and the `task` data involved.
+    *   **Synchronization:** When the app detects a transition from offline to online, the `_processSyncQueue` method is triggered.
+    *   **Processing Queue:** `_processSyncQueue` iterates through the local action queue, attempting to execute each action against the backend API (`ApiServiceAdapter`).
+        ```dart
+        Future<void> _processSyncQueue() async {
+          final queue = await _localService.loadActionQueue();
+          if (queue.isEmpty || _kanbanId == null) return;
+          bool anySynced = false;
+          for (final action in List<Map<String, dynamic>>.from(queue)) {
+            try {
+              if (action['action'] == 'add') {
+                // Logic to create task in backend
+                final taskJson = action['task'] as Map<String, dynamic>;
+                final backendTask = await _apiService.createKanbanTaskOnBackend(
+                  // ... task details from taskJson ...
+                );
+                await _apiService.addTaskToKanban(_kanbanId!, backendTask['_id']);
+                anySynced = true;
+              } else if (action['action'] == 'delete') {
+                // Logic to delete task in backend
+                final taskJson = action['task'] as Map<String, dynamic>;
+                final taskId = taskJson['id'];
+                await _apiService.removeTaskFromKanban(_kanbanId!, taskId);
+                await _apiService.deleteKanbanTaskOnBackend(taskId);
+                anySynced = true;
+              } else if (action['action'] == 'edit') {
+                 // Logic to update task in backend
+                 final taskJson = action['task'] as Map<String, dynamic>;
+                 await _apiService.updateKanbanTaskOnBackend(
+                   id: taskJson['id'],
+                   // ... updated task details from taskJson ...
+                 );
+                 anySynced = true;
+              }
+              // If backend call is successful, remove from queue
+              queue.remove(action);
+              await _localService.saveActionQueue(queue);
+            } catch (_) {
+              // If backend call fails, keep in queue for retry
+              continue;
+            }
+          }
+          if (anySynced) {
+            // After successful sync, refresh tasks from backend
+            await _fetchKanbanTasks(_kanbanId!);
+            // Show sync success message
+            _scaffoldMessengerKey.currentState?.showSnackBar(
+              const SnackBar(content: Text('Changes synced with the server.')),
+            );
+          }
+        }
+        ```
+    *   **Kanban ID Persistence:** The board ID is saved locally to ensure the offline view can load the correct board's local data.
+*   **Limitations/Future Improvements:** Robust conflict resolution (e.g., if a task is edited offline and deleted online before syncing) and handling of status/move actions in the sync queue could be enhanced.
+
+### 2. Local Storage Strategy
+
+*   **Purpose:** To store application data persistently on the device, enabling offline access and queuing of changes.
+*   **Implementation:**
+    *   **Hive Database:** A lightweight, pure-Dart key-value database is used for local persistence.
+    *   **`KanbanLocalService`:** A dedicated class to manage all interactions with Hive.
+    *   **Hive Boxes:**
+        *   `kanban_tasks`: Stores `KanbanTask` objects (serialized to JSON). Provides `saveTasks(List<KanbanTask>)` and `loadTasks()` methods.
+        *   `kanban_action_queue`: Stores `Map<String, dynamic>` representing pending actions. Provides `saveActionQueue(List<Map<String, dynamic>>)` and `loadActionQueue()` methods. Includes type safety handling for loaded data.
+        *   `kanban_id`: Stores the current Kanban board ID. Provides `saveKanbanId(String)` and `loadKanbanId()` methods.
+    *   **Type Safety:** `loadActionQueue` specifically includes mapping logic to ensure loaded data is correctly cast to `Map<String, dynamic>`.
+*   **Data Stored:** Task data (as JSON) and action details.
+*   **Limitations/Future Improvements:** For very large datasets, strategies like pagination or using a database better suited for structured queries might be considered.
+
+### 3. Multi-threading Strategy
+
+*   **Purpose:** To maintain a responsive user interface by performing blocking operations (like network requests or database I/O) without freezing the main UI thread.
+*   **Implementation:**
+    *   **Asynchronous Programming (`async`/`await`):** Dart's core concurrency model is leveraged.
+    *   Network calls (`ApiServiceAdapter` methods) and Hive database operations (`KanbanLocalService` methods) are asynchronous.
+    *   `await` is used to pause execution within `async` functions until an asynchronous operation completes, without blocking the entire application.
+*   **Note:** This primarily provides non-blocking I/O. For CPU-intensive tasks that might block the thread (not common in this UI-focused app), Dart Isolates would be used for true parallel execution.
+*   **Limitations/Future Improvements:** No significant CPU-bound tasks are present, so Isolates are not currently necessary.
+
+### 4. Caching Strategy
+
+*   **Purpose:** To store frequently accessed data in memory, reducing the need for repeated fetching from slower sources (local storage, network) and improving UI rendering speed.
+*   **Implementation:**
+    *   **In-Memory Map:** A `Map<String, List<KanbanTask>> _tasksByStatus` is used to store tasks organized by their status ('todo', 'in_progress', 'done').
+    *   **Population:** The `_updateTasksCache()` method populates this map whenever the main `tasks` list is updated (after fetching from backend or loading from local storage).
+    *   **Usage:** The `_buildColumn` widget directly accesses this cache to get the list of tasks for a specific column, avoiding repeated filtering of the main `tasks` list.
+*   **Limitations/Future Improvements:** This cache is simple and rebuilds entirely when the main task list changes. More advanced caching could involve targeted updates to the cache, time-based invalidation, or a multi-layer caching system (memory + disk).
+
 ### 8. Real Device Requirement
 Your app must work on a **real device**. Each team member must be able to present it in the oral exam.
 
