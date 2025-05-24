@@ -245,6 +245,7 @@ try {
 After implementing the local state update strategy and running the profiling again, the performance metrics for the `edit_task` operation showed a dramatic improvement.
 
 <img src="https://github.com/user-attachments/assets/9ad9578f-8c28-45c5-898d-49633df3a03e" width="300">
+
 *Caption: Performance Statistics after the task edit optimization, showing a drastically reduced average edit time of ~0.65 seconds.*
 
 The average time for the `edit_task` operation decreased to approximately **647.50ms (around 0.65 seconds)** over 8 samples. This represents a significant reduction in latency (over 85% improvement on average) for a critical user interaction.
