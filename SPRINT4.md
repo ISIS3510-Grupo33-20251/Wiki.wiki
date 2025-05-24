@@ -207,7 +207,11 @@ S4:
 | 3 | How many of my reminders have I completed?                                                             | 4    | Measures user productivity and engagement with time management tools, useful for tracking habit formation and promoting continued app use. |
 | 4 | How are my tasks distributed by status (To Do, In Progress, Done) and priority (High, Medium, Low)?    | 4    | Offers detailed insight into task management patterns, helping users visualize workload and prioritize better. Supports dashboard metrics and personal productivity analysis. |
 
+# Eventual Conectivity, Local Storage, Caching and multi-threading strategies for new features 
 
+The Grade Calculator in our app is designed to provide students with a reliable and seamless experience, even in environments with unstable or no internet connection. It uses eventual connectivity, meaning the app continuously checks for internet availability and informs the user in real-time whether they are online or offline. This ensures that users always know the current network status and can trust that their actions will be properly synced when connectivity is restored.
+
+Additionally, the calculator implements local storage using Room, allowing it to temporarily store data about each subject—including the grade percentage and current score—on the user's device. This enables students to view and update their grades without interruption, even while offline. Once a stable internet connection is detected, all locally saved data is synchronized with the remote server, ensuring data consistency and reliability.
 
 ### 8. Real Device Requirement
 Your app must work on a **real device**. Each team member must be able to present it in the oral exam.
