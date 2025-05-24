@@ -151,7 +151,7 @@ Profiling the `edit_task` operation before any specific optimization revealed a 
 
 Based on the gathered data, the average time to complete a task edit operation was approximately **4526.88ms (around 4.5 seconds)** over 8 samples. This confirmed a significant delay in the process, contributing to a poor user experience.
 
-[image](https://github.com/user-attachments/assets/63feb578-153b-4a81-981b-0c80d1908b3b)
+(https://github.com/user-attachments/assets/63feb578-153b-4a81-981b-0c80d1908b3b)
 
 *Caption: Performance Statistics before the task edit optimization, showing an average edit time of ~4.5 seconds.*
 
