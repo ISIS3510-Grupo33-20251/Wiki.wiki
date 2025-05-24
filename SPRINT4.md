@@ -54,6 +54,9 @@ Sprint 4, the features that are implemented in the app are:
 For the reminders feature, the eventual connectivity works in the same way than meetings or features. It first looks for network data and then caches the data and storages the data in a room database (we will take a deeper look next). When the app doesn't have internet, it detects it and shows a visual notification:
 ![image](https://github.com/user-attachments/assets/f50bedd3-f848-4a6d-b20a-fbdfa1ad6f6b)
 
+#### Local storage for new features
+For the remainders feature, it works with a room database that stores the data after fetching data from network. The reminders DAO was implemented to manage operations between the app and the room database and is checked if there is no internet when trying to fetch reminders from network:
+![image](https://github.com/user-attachments/assets/9cd3ea1c-2c59-4801-9712-dc7521c6ddf7)
 
 
 Sprint 4 - Implemented Business Questions 
