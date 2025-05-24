@@ -58,6 +58,12 @@ For the reminders feature, the eventual connectivity works in the same way than 
 For the remainders feature, it works with a room database that stores the data after fetching data from network. The reminders DAO was implemented to manage operations between the app and the room database and is checked if there is no internet when trying to fetch reminders from network:
 ![image](https://github.com/user-attachments/assets/9cd3ea1c-2c59-4801-9712-dc7521c6ddf7)
 
+#### Multithreading for new features
+Multithreading for the reminders feature was used the same as with prior features, using IO dispatchers to fetch data from network concurrently as can be seen in the following snippet:*
+![image](https://github.com/user-attachments/assets/2b76ba67-6fa7-4177-a3bc-121676beaec9)
+
+
+
 
 Sprint 4 - Implemented Business Questions 
 
