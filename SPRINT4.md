@@ -167,9 +167,8 @@ S4:
 | Kanban                | This feature provides a visual task board where the user can organize their activities in columns such as "To Do", "In Progress", and "Done", helping to manage academic workload more efficiently. |
 
 ## Implemented BQ's 
-S2: 
 
-# Business Questions Overview
+S2: 
 
 | # | Business Question                                                                 | Type | Description |
 |---|-----------------------------------------------------------------------------------|------|-------------|
@@ -191,8 +190,6 @@ S3:
 | 5 | When was the last time the calendar successfully synchronized with the server?  | 1    | Tracks system performance and synchronization reliability, helping detect sync failures and enhance trust in the app’s reliability for academic planning. |
 
 S4:
-
-# Additional Implemented Business Questions (Reminders, Grades, Tasks)
 
 | # | Business Question                                                                                      | Type | Description |
 |---|---------------------------------------------------------------------------------------------------------|------|-------------|
