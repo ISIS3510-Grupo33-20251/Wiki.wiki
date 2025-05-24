@@ -44,31 +44,25 @@ Free Tier
 Users on the free plan will have access to:
 
     * Authentication and basic user management.
-
-*     Note creation and editing.
-
-*     Flashcard generation using AI from class notes (limited number per month).
-
-*     Friend management and geolocation-based nearby friends feature.
-
-*     Scheduling meetings and events.
-
-*     Core kanban board usage (limited number of boards and tasks).
-
-*     Basic reminders and notifications.
+    * Note creation and editing.
+    * Flashcard generation using AI from class notes (limited number per month).
+    * Friend management and geolocation-based nearby friends feature. 
+    * Scheduling meetings and events.
+    * Core kanban board usage (limited number of boards and tasks).
+    * Basic reminders and notifications.
 
 Premium Tier (Individual Subscription)
 
 Users who upgrade to a premium plan will benefit from:
 
-   *  Unlimited note storage and document editing.
+   * Unlimited note storage and document editing.
 
-*     Unlimited AI-generated flashcards.
+   * Unlimited AI-generated flashcards.
 
-*     Unlimited Kanban boards and tasks, with advanced filtering and progress tracking.
+   * Unlimited Kanban boards and tasks, with advanced filtering and progress tracking.
 
-*     Advanced grade calculator.
-*     Priority friend proximity updates and offline caching of location data.
+   * Advanced grade calculator.
+   * Priority friend proximity updates and offline caching of location data.
 - Collected data  
 
 Data Type | Purpose | Related Features
