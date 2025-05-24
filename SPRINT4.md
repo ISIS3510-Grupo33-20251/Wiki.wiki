@@ -54,13 +54,9 @@ Users on the free plan will have access to:
 Premium Tier (Individual Subscription)
 
 Users who upgrade to a premium plan will benefit from:
-
    * Unlimited note storage and document editing.
-
    * Unlimited AI-generated flashcards.
-
    * Unlimited Kanban boards and tasks, with advanced filtering and progress tracking.
-
    * Advanced grade calculator.
    * Priority friend proximity updates and offline caching of location data.
 - Collected data  
