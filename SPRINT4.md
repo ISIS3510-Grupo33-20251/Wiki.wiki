@@ -50,6 +50,12 @@ Sprint 4, the features that are implemented in the app are:
 | Reminders             | This feature allows the user to set custom reminders for tasks, exams, or study sessions. It improves productivity and planning. |
 | Kanban                | This feature provides a visual task board where the user can organize their activities in columns such as "To Do", "In Progress", and "Done", helping to manage academic workload more efficiently. |
 
+#### Eventual Connectivity for new features
+For the reminders feature, the eventual connectivity works in the same way than meetings or features. It first looks for network data and then caches the data and storages the data in a room database (we will take a deeper look next). When the app doesn't have internet, it detects it and shows a visual notification:
+![image](https://github.com/user-attachments/assets/f50bedd3-f848-4a6d-b20a-fbdfa1ad6f6b)
+
+
+
 Sprint 4 - Implemented Business Questions 
 
 - What grade do I need on the remaining percentage to reach my target final grade?
