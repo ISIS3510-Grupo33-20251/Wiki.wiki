@@ -47,6 +47,19 @@ Design, implement, and justify at least one micro-optimization strategy:
 #### Kotlin optimizations
 The profiling on Kotlin was done using the following test scenario: logging in, creating a meeting, seeing friends and their positions, going back to the reminders screen and create a reminder. This scenario showed peaks for CPU usage of up to almost 50% and, opposed to what we thought, the CPU usage peaks are not during functionalities, but when rendering screens, in the following picture, we can see a CPU peak in detail, where we see that the only thread that is being overused is the RenderThread. The other peaks that can be seen in the trace correspond to screen changes, when the thread has to render many UI elements.
 ![image](https://github.com/user-attachments/assets/b30a859e-037d-49f9-b6ed-1569e2504268)
+
+As the main problem was with with composables and rendering, we implemented optimizations related to the rendering of the screens.
+In the following picture is a preload of the important viewModels from the AppNavHost to reduce processing when processing screens:
+![image](https://github.com/user-attachments/assets/c33ec156-2038-43eb-a441-28bab3b110d1)
+
+In the following picture we implement the use of remember for important variables, this makes the variables to be remembered in the screen even after switching screens, making the render faster for following renderings of the same screen. This strategy was used not only for these variables, but for all possible in the screen:
+![image](https://github.com/user-attachments/assets/5541ab84-6966-4728-91b7-bded4eab861e)
+
+After these micro optimizations we ran the profiler again and found the following trace:
+![image](https://github.com/user-attachments/assets/9d928770-796a-4db2-995c-0a1c58800fd6)
+
+This trace shows peaks in CPU usage as high as before the optimizations, but the experience in the app is showing better performance when changing between screens. The lack of improvement on the CPU usage could be because of the inconsistency when profiling CPU in the emulator, the emulator a lot of times fails to emulate correct CPU usage.
+
  
 
 📌 *Evaluated in the Wiki.*
