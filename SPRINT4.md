@@ -1,0 +1,138 @@
+# Sprint 4 - App Implementation and Definition
+
+## Overview  
+The **Sprint 4** deliverable finalizes the app by building on the features and business questions from previous sprints. It incorporates **multi-threading**, **local storage**, **caching**, **eventual connectivity**, and **micro-optimization strategies**.
+
+### Deadline: **May 24th, 5:00 AM**  
+**Deliverable:** Sprint 4 Wiki + Oral Exam  
+**Total Points:** 165 individual points + 40 process individual points + 16 team points
+
+---
+
+## Deliverable Breakdown
+
+### 1. Sprint 2 & 3 Features Completion (Mandatory)
+All Sprint 2 and Sprint 3 features must be finalized.  
+If feedback was given in the oral exam, apply the necessary corrections.
+
+---
+
+### 2. Value Proposition [10 Points]
+Propose and justify the value proposition of your app. This includes:
+- Implemented features  
+- Implemented business questions  
+- Revenue model  
+- Collected data  
+
+📌 *Evaluated in the Wiki.*
+
+---
+
+### 3. Micro-Optimization Strategies [40 Points]
+Design, implement, and justify at least one micro-optimization strategy:
+- Use a profiling tool **before** and **after** optimization  
+- Show performance results and code snippets before/after  
+- Justify the choice of optimization  
+
+📌 *Evaluated in the Wiki.*
+
+---
+
+### 4. New App Features [80 Points]
+Each team member must implement one **new feature**, not done in previous sprints.  
+You must meet the following requirements:
+
+- [20 pts] One feature includes **multi-threading/concurrency strategy**
+- [20 pts] One feature includes **local storage strategy**
+- [20 pts] One feature includes **caching strategy**
+- [20 pts] All features must handle **eventual connectivity**
+
+📌 *Evaluated in the Oral Exam.*
+
+> ✅ If your group has 3 members, you may **merge A and B** into a single feature.
+
+---
+
+### 5. Views [15 Points]
+Each team member implements one **new view**, different from those in Sprint 2.
+
+📌 *Total number of views must equal the number of team members.*
+
+---
+
+### 6. Business Questions (BQs) [20 Points]
+Each team member implements one **new business question**, different from Sprints 2 & 3.
+
+📌 *Preferably selected from Sprint 1 deliverable.  
+📌 Evaluated in the Oral Exam.*
+
+---
+
+### 7. Wiki Documentation (Mandatory)
+You must document the following in your Wiki (no Wiki = grade of 0):
+
+- All features (S2, S3, and S4 clearly labeled)
+- All business questions (S2, S3, S4 clearly labeled)
+- Eventual connectivity strategy(ies)
+- Local storage strategy(ies)
+- Multi-threading strategy(ies)
+- Caching strategy(ies)
+
+---
+
+### 8. Real Device Requirement
+Your app must work on a **real device**. Each team member must be able to present it in the oral exam.
+
+---
+
+### 9. App Submission Instructions (Mandatory)
+You have **10 minutes after the deadline** to submit the APK:
+
+#### Android:
+Send individual **Firebase invitations** to the following emails:
+jairocespp@gmail.com
+luisafuentesbtr@gmail.com
+andresfelipelugos@gmail.com
+eriknr56@gmail.com
+mpge2102@gmail.com
+lrodriguez22000@gmail.com
+
+
+✅ Name pattern: `isis3510-<team_number>-<platform>-Sprint4`  
+📥 Firebase guide: [Distribute Android Apps](https://firebase.google.com/docs/app-distribution/android/distribute-console)  
+📨 Notify in Teams:  
+`We group <GroupX>, on platform <PlatformY>, sent apk <apkName>.`
+
+#### iOS:
+Steps will be announced via email and Teams.
+
+🛠 Testers must be able to create a **completely new user**.  
+🐞 **Each bug = –0.5 pts** from Sprint score.
+
+---
+
+## Ethics & Competences
+
+### Ethics [Max 46 Points]
+See syllabus and competences sheet. Deadline = same as deliverable.
+
+### Team Competences [16 Points]
+- [8 pts] Use **Git flow** properly (commits, history, artifacts)
+- [8 pts] Track progress via issues, milestones, Kanban, etc.
+
+### Individual Process Competences [40 Points]
+- [20 pts] Clear, complete written artifacts
+- [20 pts] Use of repository tools (issues, squash, merge, etc.)
+
+📌 *No use of tools = 0 in deliverable + no oral exam*
+
+---
+
+## Final Notes
+
+📌 Submit **everything before the deadline**  
+🕒 Gitlab edit history will be used to enforce this  
+❌ No Google Docs or late edits will be accepted  
+✅ Always verify APK naming and messaging standards  
+
+For questions, **contact your TA or professor** during office hours.
