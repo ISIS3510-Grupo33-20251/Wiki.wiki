@@ -121,6 +121,8 @@ Steps will be announced via email and Teams.
 ### Ethics [Max 46 Points]
 See syllabus and competences sheet. Deadline = same as deliverable.
 
+Sprint 4 Ethics Video: https://youtu.be/7SC6KY_1Zgo
+
 ### Team Competences [16 Points]
 - [8 pts] Use **Git flow** properly (commits, history, artifacts)
 - [8 pts] Track progress via issues, milestones, Kanban, etc.
