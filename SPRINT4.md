@@ -1,5 +1,9 @@
 # Sprint 4 - App Implementation and Definition
 
+Kotlin app: https://github.com/ISIS3510-Grupo33-20251/group33_kotlin
+
+Dart app: https://github.com/ISIS3510-Grupo33-20251/group33_dart
+
 ## Overview  
 The **Sprint 4** deliverable finalizes the app by building on the features and business questions from previous sprints. It incorporates **multi-threading**, **local storage**, **caching**, **eventual connectivity**, and **micro-optimization strategies**.
 
