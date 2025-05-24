@@ -14,6 +14,7 @@ Welcome to the project wiki! Here you will find all the documentation for each M
 - [**SPRINT 1**](./Sprint1)
 - [**SPRINT 2**](./Sprint2)
 - [**SPRINT 3**](./SPRINT3)
+- [**SPRINT 4**](./SPRINT4)
 
 ## Navigation
 Use the links provided above to navigate through the different MS pages.
