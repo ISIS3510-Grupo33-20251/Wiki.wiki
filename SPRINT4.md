@@ -32,6 +32,12 @@ Sprint 4, the features that are implemented in the app are:
 | Reminders             | This feature allows the user to set custom reminders for tasks, exams, or study sessions. It improves productivity and planning. |
 | Kanban                | This feature provides a visual task board where the user can organize their activities in columns such as "To Do", "In Progress", and "Done", helping to manage academic workload more efficiently. |
 
+Sprint 4 - Implemented Business Questions 
+
+- What grade do I need on the remaining percentage to reach my target final grade?
+- What percentage of the created reminders are being deleted?
+- How many of my reminders have I completed?
+- How are my tasks distributed by status (To Do, In Progress, Done) and priority (High, Medium, Low)?
 
 
 📌 *Evaluated in the Wiki.*
