@@ -99,7 +99,7 @@ Sprint 4 - Implemented Business Questions
 - What percentage of the created reminders are being deleted?
 - How many of my reminders have I completed?
 - How are my tasks distributed by status (To Do, In Progress, Done) and priority (High, Medium, Low)?
-
+- Which subject has the lowest average grade?
 
 
 📌 *Evaluated in the Wiki.*
@@ -416,6 +416,7 @@ S4:
 | 2 | What percentage of the created reminders are being deleted?                                            | 3    | Monitors reminder usage trends to identify potential usability issues, cluttered UX, or irrelevant notifications that lead to deletion. Informs improvements to feature design. |
 | 3 | How many of my reminders have I completed?                                                             | 2    | Measures user productivity and engagement with time management tools, useful for tracking habit formation and promoting continued app use. |
 | 4 | How are my tasks distributed by status (To Do, In Progress, Done) and priority (High, Medium, Low)?    | 2    | Offers detailed insight into task management patterns, helping users visualize workload and prioritize better. Supports dashboard metrics and personal productivity analysis. |
+| 5 | "Which subject has the lowest average grade?"   | 2    | Identifies academic areas where performance is weakest, enabling targeted interventions. Supports progress tracking, personalized study planning, and performance improvement strategies. |
 
 # Eventual Conectivity, Local Storage, Caching and multi-threading strategies for new features 
 
